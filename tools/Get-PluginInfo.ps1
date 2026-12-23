@@ -114,6 +114,16 @@ namespace BUtler {
 }
 '@ -Language CSharp -ErrorAction Stop
 
+# AviUtl plugins store strings in Shift_JIS. PtrToStringAnsi depends on the system locale.
+function ReadShiftJisString([IntPtr]$Ptr) {
+  if ($Ptr -eq [IntPtr]::Zero) { return $null }
+  $length = 0
+  while ([Marshal]::ReadByte($Ptr, $length) -ne 0) { $length++ }
+  $bytes = [byte[]]::new($length)
+  [Marshal]::Copy($Ptr, $bytes, 0, $length)
+  return [System.Text.Encoding]::GetEncoding(932).GetString($bytes)
+}
+
 filter LoadInfo {
   [CmdletBinding()]
   param(
@@ -123,14 +133,14 @@ filter LoadInfo {
     [IntPtr]$Plugin
   )
 
-  $name = [Marshal]::PtrToStringAnsi([Marshal]::ReadIntPtr($Plugin, $Offset.Name))
+  $name = ReadShiftJisString ([Marshal]::ReadIntPtr($Plugin, $Offset.Name))
   if ($Offset.InformationCondition) {
     $flag = [Marshal]::ReadInt32($Plugin + $Offset.InformationCondition.Flag)
     if (($flag -band $Offset.InformationCondition.FlagMask) -eq 0) {
       return [PSCustomObject]@{ Name = $name; Information = $null }
     }
   }
-  $info = [Marshal]::PtrToStringAnsi([Marshal]::ReadIntPtr($Plugin, $Offset.Information))
+  $info = ReadShiftJisString ([Marshal]::ReadIntPtr($Plugin, $Offset.Information))
   return [PSCustomObject]@{ Name = $name; Information = $info }
 }
 
@@ -216,7 +226,11 @@ function GetPluginInfo {
 
 $ret = GetPluginInfo $TargetFile
 if ($RetAsJson) {
-  ConvertTo-Json $ret -Compress
+  # Escape non-ASCII characters so that the output does not depend on the console code page
+  $json = ConvertTo-Json $ret -Compress
+  if ($json) {
+    [regex]::Replace($json, '[^\x00-\x7F]', { param($m) '\u{0:x4}' -f [int]$m.Value[0] })
+  }
 }
 else {
   $ret

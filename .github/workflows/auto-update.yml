@@ -20,7 +20,16 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          $failed = @()
           .\tools\AutoUpdate.ps1 -ReturnSources | ForEach-Object {
             $json = $_ | ConvertTo-Json -Compress -AsArray
-            gh workflow run create-manifest.yml -f "sources=$([System.Web.HttpUtility]::UrlEncode($json))"
+            # Pass the inputs via stdin because they can exceed the command line length limit of Windows
+            @{ sources = [System.Web.HttpUtility]::UrlEncode($json) } | ConvertTo-Json -Compress |
+              gh workflow run create-manifest.yml --json
+            if ($LASTEXITCODE -ne 0) {
+              $failed += "$(@($_)[0].Developer)/$(@($_)[0].Identifier)"
+            }
+          }
+          if ($failed) {
+            throw "Failed to run create-manifest.yml: $($failed -join ', ')"
           }

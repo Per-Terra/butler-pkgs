@@ -32,14 +32,15 @@ jobs:
           SOURCES: ${{ github.event.inputs.sources }}
         run: |
           # Check if the sources input is a valid JSON
+          # Wrap Group-Object in @(): a single GroupInfo's Count is the number of its members, not of groups
           $sources = ConvertFrom-Json -InputObject ([System.Web.HttpUtility]::UrlDecode($env:SOURCES))
           if (-not $sources) {
             throw 'The sources input is empty or invalid JSON.'
           }
-          if (($sources | Group-Object -Property Identifier).Count -gt 1) {
+          if (@($sources | Group-Object -Property Identifier).Count -gt 1) {
             throw 'The Identifier of all sources must be the same.'
           }
-          if (($sources | Group-Object -Property Developer).Count -gt 1) {
+          if (@($sources | Group-Object -Property Developer).Count -gt 1) {
             throw 'The Developer of all sources must be the same.'
           }
 

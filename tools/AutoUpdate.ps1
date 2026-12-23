@@ -201,6 +201,11 @@ process {
       }
     }
 
+    # 同じバージョンのリリースが複数ある場合は、最も新しいものだけを残す
+    $sources = @($sources | Group-Object -Property { $_.Version } | ForEach-Object {
+        $_.Group | Sort-Object -Property { $_.ReleaseDate } -Descending -Stable | Select-Object -First 1
+      })
+
     if ($sources) {
       Write-Host "$($sources.Count) 件の更新が見つかりました: $($target.Developer)/$($target.Identifier)"
 
