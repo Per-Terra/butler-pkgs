@@ -1,0 +1,31 @@
+# Created using CreateManifest.ps1 v0.3.0
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Per-Terra/butler-pkgs/main/schemas/JSON/manifest/0.3.0.json
+
+Identifier: AudioDecay
+DisplayName: 音声劣化
+Version: "1.01"
+ReleaseDate: 2025-05-13
+Section: Other
+Depends:
+- patch.aul (>= r43+ss58)
+InstalledSize: 23010
+Developer:
+- sigma-axis
+Description: |-
+  音声を意図的に劣化させる拡張編集フィルタプラグイン
+  AviUtl の拡張編集に「音声劣化」フィルタ効果とフィルタオブジェクトを追加するプラグインです．音声のサンプルレートやビットレートを疑似的に下げて，音質を意図的に落とします．
+Website:
+- https://github.com/sigma-axis/aviutl_AudioDecay
+Files:
+- SourceUrl: https://github.com/sigma-axis/aviutl_AudioDecay/releases/download/v1.01/aviutl_AudioDecay-v1.01.zip
+  SHA256: 617a924ef1250624166f86380c737e7671f6b24b37fdced4740042cc1920be59
+  Files:
+  - Path: AudioDecay.eef
+    SHA256: 5b32e3864191ea6f32a41f2420618e4b19244c96d733b93e8ddc0b4abea1961b
+    Install:
+      TargetPath: plugins/AudioDecay.eef
+  - Path: LICENSE
+    SHA256: f4e7f373b9b996950337e8d41a4a2939c2d90b7725e9baf3d5084a22717ad328
+  - Path: README.md
+    SHA256: 12e3ec885d8c246c847a1ca94a09d64a25caf464c43583ecf84244aca5cde295
+ManifestVersion: 0.3.0
