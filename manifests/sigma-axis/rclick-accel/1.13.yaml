@@ -36,8 +36,8 @@ Files:
   - Path: README.md
     SHA256: 57e8d87a330a2754452e57283a2ae67f295070f343950a9c66701cf56cfbef28
 Plugins:
-- Name: '%E�N�S�?�j�.?[�J�X�^�}�C�Y'
-  Information: '%E�N�S�?�j�.?[�J�X�^�}�C�Y v1.13 by sigma-axis'
+- Name: 右クリメニューカスタマイズ
+  Information: 右クリメニューカスタマイズ v1.13 by sigma-axis
   Type: Filter
   InstallPath: plugins/rclick_accel.auf
 ManifestVersion: 0.3.0
