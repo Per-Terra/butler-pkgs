@@ -1,0 +1,60 @@
+# Created using CreateManifest.ps1 v0.3.0
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Per-Terra/butler-pkgs/main/schemas/JSON/manifest/0.3.0.json
+
+Identifier: ShowWaveform
+DisplayName: アイテム内音声波形
+Version: 7.3.2
+ReleaseDate: 2025-06-24
+Section: Plugin/Other
+Conflicts:
+- NoScrollText
+InstalledSize: 425014
+Developer:
+- hebiiro
+Description: 拡張編集ウィンドウの音声アイテム内に音声波形を表示するプラグイン
+Website:
+- https://github.com/hebiiro/AviUtl-Plugin-ShowWaveform
+Files:
+- SourceUrl: https://github.com/hebiiro/AviUtl-Plugin-ShowWaveform/releases/download/7.3.2/ShowWaveform.7.3.2.zip
+  SHA256: a33050378f3614518b0696d4a3a27c2172fccf9f65326769736952c492331e06
+  Files:
+  - Path: CREDITS.md
+    SHA256: 9291f9367a93069f2824ae73dc2f0c644c69c9aa04d0ebe7b2ea1bea56630684
+  - Path: LICENSE
+    SHA256: 3d6b7000e4c97535281d455b50d5bd84ef6124e29b9d73782cf490faeb6d45e0
+  - Path: README.md
+    SHA256: 01e2c7e55440024895b97ad16eba5a2a7f41813116553358b50357b7834c6338
+  - Path: ShowWaveform.auf
+    SHA256: cc7795cd12910dfa20580315d408a2bbfe7225899fa0915ffbdac4aef68c7453
+    Install:
+      TargetPath: plugins/ShowWaveform.auf
+  - Path: ShowWaveform/Config.ini
+    SHA256: b48481c758de6be0f2fe57e788bd7f09836d17885be42a538528a6634f943c7e
+    Install:
+      TargetPath: plugins/ShowWaveform/Config.ini
+      ConfFile: true
+  - Path: ShowWaveform/NanoVGd32.dll
+    SHA256: 8d51d77413d63377dd2e75ed22a941aaeac56da21cb50804a744e5c9c5000edf
+    Install:
+      TargetPath: plugins/ShowWaveform/NanoVGd32.dll
+  - Path: ShowWaveform/ReaderProcess.exe
+    SHA256: fb41cce15bccb57f7804a70084686b82ae52e50f45877903d2334cb908b9dde4
+    Install:
+      TargetPath: plugins/ShowWaveform/ReaderProcess.exe
+      Method: Copy
+  - Path: ShowWaveform/ShowWaveform.exe
+    SHA256: 0c0f612bab3a5d2dd05649f62531d48428b5a198f4e6e40de104cc15b58f053f
+    Install:
+      TargetPath: plugins/ShowWaveform/ShowWaveform.exe
+      Method: Copy
+  - Path: ShowWaveform/ShowWaveform.ini
+    SHA256: 6e507fcb84802d13e5131b15e2788f004bd9e1358003148e2b7534ed90491c79
+    Install:
+      TargetPath: plugins/ShowWaveform/ShowWaveform.ini
+      ConfFile: true
+Plugins:
+- Name: アイテム内音声波形
+  Information: アイテム内音声波形 7.3.2 by 蛇色
+  Type: Filter
+  InstallPath: plugins/ShowWaveform.auf
+ManifestVersion: 0.3.0
