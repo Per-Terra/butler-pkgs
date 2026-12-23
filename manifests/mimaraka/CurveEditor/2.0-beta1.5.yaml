@@ -1,0 +1,67 @@
+# Created using CreateManifest.ps1 v0.3.0
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Per-Terra/butler-pkgs/main/schemas/JSON/manifest/0.3.0.json
+
+Identifier: CurveEditor
+DisplayName: Curve Editor for AviUtl
+Version: 2.0-beta1.5
+ReleaseDate: 2026-06-25
+Section: Plugin/Other
+InstalledSize: 6010412
+Developer:
+- mimaraka
+Description: 様々なイージングを作成・管理することができる AviUtl 用のプラグイン・スクリプト
+Website:
+- https://github.com/mimaraka/aviutl-plugin-curve_editor
+Files:
+- SourceUrl: https://github.com/mimaraka/aviutl-plugin-curve_editor/releases/download/v2.0-beta1.5/curve_editor-v2.0-beta1.5.zip
+  SHA256: 1c3d30fb18370c74880893672a21456d90aa8d07daa973f6e47a891e07e08925
+  Files:
+  - Path: curve_editor-v2.0-beta1.5/@Curve Editor.tra
+    SHA256: c40cb9309918cc880d4cb79ce4ae22dd88e8ca27f406d2a8081a865ad605b000
+    Install:
+      TargetPath: script/@Curve Editor.tra
+  - Path: curve_editor-v2.0-beta1.5/curve_editor.auf
+    SHA256: 83ef66e381fb617aaa7776397ac3272acb4ae16da2a3938b7eeaa7b901f828bd
+    Install:
+      TargetPath: plugins/curve_editor.auf
+  - Path: curve_editor-v2.0-beta1.5/curve_editor.lua
+    SHA256: 3cced07450323b982d034fc725d4bd5f3f152da9caaed9dbc58e42bed919a878
+    Install:
+      TargetPath: curve_editor.lua
+  - Path: curve_editor-v2.0-beta1.5/LICENSE.txt
+    SHA256: 2615eff3ee39c0239245a51aec8555428f9c7488103429349ac1ed23328f4458
+  - Path: curve_editor-v2.0-beta1.5/Readme.html
+    SHA256: a5155e778e4f799768881445b40e1964c9b1bd44432d35472c8d97d96bd83dcb
+  - Path: curve_editor-v2.0-beta1.5/THIRD_PARTY_LICENSES.md
+    SHA256: 1f4bc7dd5883f03251cba554be72cc054af019b2ad8dc9723d000ec801cfc1b4
+  - Path: curve_editor-v2.0-beta1.5/curve_editor/ui/index.html
+    SHA256: 45e641f8fa8d7a9075d51cc1e4c4fdefc8da808d4ab041a4dd3bcbd484fbdd4c
+    Install:
+      TargetPath: plugins/curve_editor/ui/index.html
+      Method: Copy
+  - Path: curve_editor-v2.0-beta1.5/curve_editor/ui/assets/codicon-B_Z2XQ3P.ttf
+    SHA256: 388ddde39e5e140c9611487de23bbb56b6c79d28435df5dba819626945053b36
+    Install:
+      TargetPath: plugins/curve_editor/ui/assets/codicon-B_Z2XQ3P.ttf
+      Method: Copy
+  - Path: curve_editor-v2.0-beta1.5/curve_editor/ui/assets/editor.worker-DX46JrWG.js
+    SHA256: abefde6c4170825184fe0014c4cfa08cf6c5461be15d48eb62d1624f070b33c4
+    Install:
+      TargetPath: plugins/curve_editor/ui/assets/editor.worker-DX46JrWG.js
+      Method: Copy
+  - Path: curve_editor-v2.0-beta1.5/curve_editor/ui/assets/index-C_MS6c6B.css
+    SHA256: f256a859d6ee70193846b457a1e3b16bebea462ea6921e95684bed5a4c43daac
+    Install:
+      TargetPath: plugins/curve_editor/ui/assets/index-C_MS6c6B.css
+      Method: Copy
+  - Path: curve_editor-v2.0-beta1.5/curve_editor/ui/assets/index-iZ2Rsiq0.js
+    SHA256: cffc71b9dcbbfa5c1e639b267834cc50247a50ec5f9317b5faad86a2f455e46a
+    Install:
+      TargetPath: plugins/curve_editor/ui/assets/index-iZ2Rsiq0.js
+      Method: Copy
+Plugins:
+- Name: Curve Editor
+  Information: Curve Editor v2.0-beta1.5
+  Type: Filter
+  InstallPath: plugins/curve_editor.auf
+ManifestVersion: 0.3.0
