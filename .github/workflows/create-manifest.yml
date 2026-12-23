@@ -47,7 +47,12 @@ jobs:
           # Set the output parameters
           "identifier=$($sources[0].Identifier)" >> $env:GITHUB_OUTPUT
           "developer=$($sources[0].Developer)" >> $env:GITHUB_OUTPUT
-          "versions=$($sources.Version -join ', ')" >> $env:GITHUB_OUTPUT
+          # The title of a pull request is limited to 256 characters
+          $versions = $sources.Version -join ', '
+          if ($versions.Length -gt 150) {
+            $versions = "$(@($sources).Count) versions"
+          }
+          "versions=$versions" >> $env:GITHUB_OUTPUT
 
           # Create the manifest
           Write-Host "Creating manifest: $($sources[0].Developer)/$($sources[0].Identifier)"
