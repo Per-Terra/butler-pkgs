@@ -32,21 +32,27 @@ jobs:
           SOURCES: ${{ github.event.inputs.sources }}
         run: |
           # Check if the sources input is a valid JSON
+          # Wrap Group-Object in @(): a single GroupInfo's Count is the number of its members, not of groups
           $sources = ConvertFrom-Json -InputObject ([System.Web.HttpUtility]::UrlDecode($env:SOURCES))
           if (-not $sources) {
             throw 'The sources input is empty or invalid JSON.'
           }
-          if (($sources | Group-Object -Property Identifier).Count -gt 1) {
+          if (@($sources | Group-Object -Property Identifier).Count -gt 1) {
             throw 'The Identifier of all sources must be the same.'
           }
-          if (($sources | Group-Object -Property Developer).Count -gt 1) {
+          if (@($sources | Group-Object -Property Developer).Count -gt 1) {
             throw 'The Developer of all sources must be the same.'
           }
 
           # Set the output parameters
           "identifier=$($sources[0].Identifier)" >> $env:GITHUB_OUTPUT
           "developer=$($sources[0].Developer)" >> $env:GITHUB_OUTPUT
-          "versions=$($sources.Version -join ', ')" >> $env:GITHUB_OUTPUT
+          # The title of a pull request is limited to 256 characters
+          $versions = $sources.Version -join ', '
+          if ($versions.Length -gt 150) {
+            $versions = "$(@($sources).Count) versions"
+          }
+          "versions=$versions" >> $env:GITHUB_OUTPUT
 
           # Create the manifest
           Write-Host "Creating manifest: $($sources[0].Developer)/$($sources[0].Identifier)"
