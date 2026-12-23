@@ -1,0 +1,1362 @@
+# Created using CreateManifest.ps1 v0.3.0
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Per-Terra/butler-pkgs/main/schemas/JSON/manifest/0.3.0.json
+
+Identifier: Ultimate
+DisplayName: アルティメットプラグイン
+Version: r118
+ReleaseDate: 2026-08-31
+Section: Plugin/Other
+Depends:
+- aviutl (= 1.10)
+- exedit (= 0.92)
+- Ultimate-Python
+InstalledSize: 15298345
+Developer:
+- hebiiro
+Description: AviUtlを使いやすくする複合プラグイン
+Website:
+- https://github.com/hebiiro/anti.aviutl.ultimate.plugin
+Files:
+- SourceUrl: https://github.com/hebiiro/anti.aviutl.ultimate.plugin/releases/download/r118/ultimate_r118.zip
+  SHA256: 70d80d78f08d6cef67ce3499ef02a303a5eeac3a039f30d9bdad6e115159f90b
+  Files:
+  - Path: CREDITS.md
+    SHA256: a2bcca09ef4bc459f65715a122429a4bb0869acf7f666b2d50abaf8d6ae1e553
+  - Path: install.exe
+    SHA256: 7a068a7dd5a8cf2b962bc4d1cd5df5dc65434dd0130f13b35b3935939d8bfa35
+  - Path: LICENSE
+    SHA256: 2596329b2330c24af36369811c4c3c5cd39a43619aeee69ebcb5c2269171a1d3
+  - Path: README.md
+    SHA256: 2338900dca2f34092da77180597c278182ec29896d7d17baed3a4a576f68e481
+  - Path: install/config.json
+    SHA256: ae4f657fa214be814d123f697ea14ce83b118de3f7f4cac040b5a0914a75af5f
+  - Path: install/spec.json
+    SHA256: 625f7207e1c9fd01bb2476e6fabbdbcc07a1f9fed8a7e9de3ca9f8465c7d27e1
+  - Path: install/assets/aviutl_dark.exe.manifest
+    SHA256: e2bd0b280d92c833f02733c04bfd5a15ae8c0c029b9db5830411120f35993e9e
+  - Path: install/runtime/concrt140.dll
+    SHA256: a2b04c69868b08a600518ebbad1661d38de4dd0e0a8e638c22d4641d410e50b1
+  - Path: install/runtime/msvcp140_1.dll
+    SHA256: 01a58552686d0c6b9fd67a7ac81169fc0013aedf59a8efdc611f94907489a31c
+  - Path: install/runtime/msvcp140_2.dll
+    SHA256: 2a5365e03cc6e78b408dfca81537f3734bf3d7cf9cc13ae33204dfbc641dbe43
+  - Path: install/runtime/msvcp140_atomic_wait.dll
+    SHA256: c4a2bae74e008a5bb2445f9078c14df9dcb03267248dfa64e7d04cdc8af5208e
+  - Path: install/runtime/msvcp140_codecvt_ids.dll
+    SHA256: a5cbecfd9b8892ec9a60e30fef7ef2158032c6d91efdfbaca87c082bcd48bfa9
+  - Path: install/runtime/msvcp140.dll
+    SHA256: 97e71a3c697fb1ab3af777db39009e4602525e8c3aff0837ecc7031cba188165
+  - Path: install/runtime/vccorlib140.dll
+    SHA256: 89ed5a6877a87ec3ec9fe4a0fb14dc950599f0b67318e746084a0c333a6c865f
+  - Path: install/runtime/vcruntime140_threads.dll
+    SHA256: bb2b1d16187562376fc888059e2cbbf26c5404f6a4bb7197d1d01b970f199667
+  - Path: install/runtime/vcruntime140.dll
+    SHA256: a9d7732a3c3de09f0601a7fa2555093dcb49f08e2fc62a86091461f0f38393ed
+  - Path: plugins/ultimate.auf
+    SHA256: d79da54b17adea2a9032416fd9e8b73c6b2af4d8cb20a3870d63f4fdba25caa4
+    Install:
+      TargetPath: plugins/ultimate.auf
+  - Path: plugins/ultimate.aul
+    SHA256: e793e004db2bf54e90deebfded9df9126a6ad019f24e6e9c4cd9bcbdca57a3eb
+    Install:
+      TargetPath: plugins/ultimate.aul
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/number.json
+    SHA256: 4dfba040023e5dc6d1c4865f934e633b61fc624f7737ff2d18dee4929e47d7d4
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/number.json
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/simple_bar.json
+    SHA256: 833eb3e5dc8164c3ccf054b779aaeceeff1bfaa0f8cec149893e0f5ce4fe56a7
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/simple_bar.json
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/simple_spectre.json
+    SHA256: 0e2a46394f3bef0c3b8258f7843caa5c78a3bd0a919ce1722728ff8bbbe0402d
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/simple_spectre.json
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/number/editor.html
+    SHA256: 8de36bfb380dc7efaaac75e07143efefcef263c223dfe44ec0130f924eb8892f
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/number/editor.html
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/number/style.css
+    SHA256: 8f72e0b75a71629f8ccfc2fc0619547fd58384537fe1f29a58975872012788a2
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/number/style.css
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/number/visual.html
+    SHA256: 6dd1749220525505bc08d06b4d79c0046b1f1872fda5175a622c73b7c39a2b2e
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/number/visual.html
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/simple_bar/editor.html
+    SHA256: 2735f323567f00ebc238867babe463a554ec74288bae99f85da404a745689033
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/simple_bar/editor.html
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/simple_bar/main.js
+    SHA256: 24ba8eb73e8b711f4dff5b0bda9f81b75695ad66cfdf414efe8df4e2ec3bb0f6
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/simple_bar/main.js
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/simple_bar/style.css
+    SHA256: f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/simple_bar/style.css
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/simple_bar/visual.html
+    SHA256: 5ceffdc170956f2cf28800110440b34baf893577aec4d2e10550f1b4669d8e73
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/simple_bar/visual.html
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/simple_spectre/editor.html
+    SHA256: e53a394e14b9c03052f3f7addfdaa456021b00f26521f383d475d6bc8afef24c
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/simple_spectre/editor.html
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/simple_spectre/main.js
+    SHA256: 24ba8eb73e8b711f4dff5b0bda9f81b75695ad66cfdf414efe8df4e2ec3bb0f6
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/simple_spectre/main.js
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/simple_spectre/style.css
+    SHA256: f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/simple_spectre/style.css
+  - Path: plugins/ultimate/assets/audio_visualizer_ui/simple_spectre/visual.html
+    SHA256: bafcfbfe770147f4b264aaae810ed819495c9a491e11012c0b2adddabcd4806a
+    Install:
+      TargetPath: plugins/ultimate/assets/audio_visualizer_ui/simple_spectre/visual.html
+  - Path: plugins/ultimate/assets/dark/aviutl_dark.exe.manifest
+    SHA256: 24ca12495a21cfd31071d6cf128cc7f1398a4e8aa10bf1be9a533cc53d3c201b
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/aviutl_dark.exe.manifest
+  - Path: plugins/ultimate/assets/dark/boot.py
+    SHA256: 3841c9d5770f4c797b6673cafadf9589a2ffc8a22d9c51c8d465664ab45dc057
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/boot.py
+  - Path: plugins/ultimate/assets/dark/dark.pyd
+    SHA256: 8ba0ea7716503004c0207b3af1a1615282918ef0de462446d9596a40893d857f
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/dark.pyd
+  - Path: plugins/ultimate/assets/dark/core/__init__.py
+    SHA256: 23f685d879b7d206d4213a2e9ced740c54a816ec8f60f3996d445d62be859fcf
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/core/__init__.py
+  - Path: plugins/ultimate/assets/dark/core/const.py
+    SHA256: 0b6d3b3ad1f82e26d4fc334d9fdcef4a624570ce0b23db45bef025ed4f820655
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/core/const.py
+  - Path: plugins/ultimate/assets/dark/core/control.py
+    SHA256: 4439dd7040d2e8d5f4873d6f8b92620e0a777e5077559887583e793de57e98d2
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/core/control.py
+  - Path: plugins/ultimate/assets/dark/core/function.py
+    SHA256: 247992057a6710336a3c646eaaf4abcc242fb80300c7e57b6b92b8a141781520
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/core/function.py
+  - Path: plugins/ultimate/assets/dark/core/handler.py
+    SHA256: c74995c764416c74a59548d8038988fac6137a764953f2f6923703c6e454f3f0
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/core/handler.py
+  - Path: plugins/ultimate/assets/dark/core/manager.py
+    SHA256: 0c38f018c756e89f2e1f9cf71b4a024d9df617725dc775cb2ca78a788984107c
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/core/manager.py
+  - Path: plugins/ultimate/assets/dark/design/brick/__init__.py
+    SHA256: e27d704eae60481eb8c05dd0d56fabb271a19cfd181f117982cb2179af180c14
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/brick/__init__.py
+  - Path: plugins/ultimate/assets/dark/design/brick/button.py
+    SHA256: 1449f80d88e8c91b5f43a1c4bd07ceb5d2313ff73b9a64e90052240b91c6ecd5
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/brick/button.py
+  - Path: plugins/ultimate/assets/dark/design/brick/combobox.py
+    SHA256: b9df310789ef58825c023c1b56178959edfde907be0294f90976f9744eb7d532
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/brick/combobox.py
+  - Path: plugins/ultimate/assets/dark/design/brick/const.py
+    SHA256: 61378b1b5e1e7eccf3c458dc30ffa7f2227d471af12d7600c985304dfab297df
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/brick/const.py
+  - Path: plugins/ultimate/assets/dark/design/brick/exedit.py
+    SHA256: 7a60389a345e2f669b15f714ecc5bca5ecaae598012847cc42f18d11fb6a4968
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/brick/exedit.py
+  - Path: plugins/ultimate/assets/dark/design/brick/header.py
+    SHA256: 9c72fe32a4a3fb3d47f0d7c18856bed3484331fc729a13ef2de916f7fc022c7d
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/brick/header.py
+  - Path: plugins/ultimate/assets/dark/design/brick/include.py
+    SHA256: 96a1f010621cd894d1fff552b95d1fcab95354a2b01e8cff80f14b863a26db46
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/brick/include.py
+  - Path: plugins/ultimate/assets/dark/design/brick/scrollbar.py
+    SHA256: 08fe6a35f6bb87d2cfe48e4006cf497a1bb7a2bd2e5cbed1de0a454e1279847e
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/brick/scrollbar.py
+  - Path: plugins/ultimate/assets/dark/design/brick/spin.py
+    SHA256: 3fc5002ee0b1796a96efaf09afbc663648de061c6fcd3e80a0e2588e75341f61
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/brick/spin.py
+  - Path: plugins/ultimate/assets/dark/design/brick/tab.py
+    SHA256: 8000544382587ac4ce22e6ff87d429ef879c3569047a27d8c2a8a4b875b68f65
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/brick/tab.py
+  - Path: plugins/ultimate/assets/dark/design/brick/toolbar.py
+    SHA256: f8530a585cbe3bb424c6eae14b182592d024c84aba334e43a9eedcf17c7b228d
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/brick/toolbar.py
+  - Path: plugins/ultimate/assets/dark/design/brick/trackbar.py
+    SHA256: d72cffb5a8ea863f61c42c0d4aa08a0ab21011aa37d7894b7c2d988bd1f03df8
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/brick/trackbar.py
+  - Path: plugins/ultimate/assets/dark/design/flat/__init__.py
+    SHA256: eb9aa13ee376186d80210d114acf1dcfb78fe1865947bf6369770064c8ac5ab9
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/flat/__init__.py
+  - Path: plugins/ultimate/assets/dark/design/flat/button.py
+    SHA256: 08aad88cc5c98d4aa5cc1ad98e13ccb9242612695a2d5df1c72772ca0c04542b
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/flat/button.py
+  - Path: plugins/ultimate/assets/dark/design/flat/combobox.py
+    SHA256: 2dc720b02efb13c123e5e15047912938c1e587c27fa1300e196a2e73298dc128
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/flat/combobox.py
+  - Path: plugins/ultimate/assets/dark/design/flat/const.py
+    SHA256: 61378b1b5e1e7eccf3c458dc30ffa7f2227d471af12d7600c985304dfab297df
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/flat/const.py
+  - Path: plugins/ultimate/assets/dark/design/flat/exedit.py
+    SHA256: 7446611eb65358980ccbb0f1142bef58bbe2f599b35a5fed26a8e7dc868b98db
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/flat/exedit.py
+  - Path: plugins/ultimate/assets/dark/design/flat/header.py
+    SHA256: b32f4a1ce1d005607a20ab07b254f0cf68380afe2997f2e6fc2f12aab5fe5042
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/flat/header.py
+  - Path: plugins/ultimate/assets/dark/design/flat/include.py
+    SHA256: 96a1f010621cd894d1fff552b95d1fcab95354a2b01e8cff80f14b863a26db46
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/flat/include.py
+  - Path: plugins/ultimate/assets/dark/design/flat/spin.py
+    SHA256: e477596603c1a36bd932d3748035fe9c26603161de905ddbae2b79654676cbd5
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/flat/spin.py
+  - Path: plugins/ultimate/assets/dark/design/flat/tab.py
+    SHA256: 97b69731eaa54400d597922c7950c1db649e3d04810fec0da8d9d88af270ced9
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/flat/tab.py
+  - Path: plugins/ultimate/assets/dark/design/flat/toolbar.py
+    SHA256: cf8cd108639eca7df03b038cc143ec9f99b17442fcbc445ee8255028f9822a68
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/flat/toolbar.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/__init__.py
+    SHA256: 0178091891e67fa30fd9eabea481bf039ff73b8f9526d3bd51ef9902f3299248
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/__init__.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/button.py
+    SHA256: 7bc557342066b9a2069f488f2d8d2bc8afb5401fe8f2386184ecae7103a9532b
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/button.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/combobox.py
+    SHA256: f4e13954baef59857c9e40d4cf73f9148558b68f267e4ae88911216782e26dd2
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/combobox.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/command_module.py
+    SHA256: eea8f71f8f381900dfcd5085f856ad8b4c60b74962073105ade32473a823d71a
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/command_module.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/common_items_dialog.py
+    SHA256: 1070716b06ffb985e843f748a144dfa6251f2f55483e882a27d44fda7bd4981c
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/common_items_dialog.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/const.py
+    SHA256: 4a910f74310e0e184a3acc7e642a961f56151d1b4bfaa7fa004ae909114ed385
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/const.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/dialog.py
+    SHA256: 446e0a719fad6de52096a80cfbe94cbcdaff7e62665e01d87a654f3356792135
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/dialog.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/edit.py
+    SHA256: e37c82ef423cdae89ed32f4f423193ededd0a3b7a8e2b0a2ccb60cd1bbb5fcae
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/edit.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/exedit.py
+    SHA256: 9f9ef71661851f63f3c9fb52603e32fcc880dc5632ba2756273f2ffa2db52681
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/exedit.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/header.py
+    SHA256: 58bc838f1150568ff307cfcf0fd0d84c74b5206a4b638ea0b72c3a8acf495014
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/header.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/listbox.py
+    SHA256: a6dfe53072c6751c769a9c493be3488b46ca213b2bb3028568402ef2dbb869b6
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/listbox.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/listview.py
+    SHA256: 390de4b7cbe7143b89a77de3a6f7e537de87f2e1ac226baeb9f97fdec8094254
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/listview.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/menu_bar.py
+    SHA256: ecf3287e36324ae57d104bacae75ec40153d94ee439244b885b8d516527f5161
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/menu_bar.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/menu_icon.py
+    SHA256: 987690d1eba48741d0fc45f7bc86565f98fa41a3517f00254d0b109205f2796d
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/menu_icon.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/menu_popup.py
+    SHA256: 830910887fd441e001d8a849d8b127c53bb6ae951c4ee72496082a35a746a7ff
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/menu_popup.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/menu.py
+    SHA256: aceb48e93bcfdb17c8277c8a45e7d9dd765788d5e6a5eb79a15bb1c1e4d4bb9c
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/menu.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/preview_pane.py
+    SHA256: a864a2a703ef359b1c72d1ef1f15a6374ee446d07053a3d10d14fe13d11476bd
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/preview_pane.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/scrollbar.py
+    SHA256: c0bc73a0d4538f92d08137e55b4bc8ad0885481292f7041671c6931c74ac2ac3
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/scrollbar.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/spin.py
+    SHA256: 07197719c877a8e92fbcba511543d824c8e3f72d484a28930011f7582091d14f
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/spin.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/static.py
+    SHA256: cb67c7acfca81fd7636e80fbfb96f02d32b12dc826abd8c759f5e3069a8cf165
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/static.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/tab.py
+    SHA256: cf2ef354f7ceabe660ba23d886821381a6802a0ee519b331c32fcf8a1c683ab5
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/tab.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/toolbar.py
+    SHA256: aea973f132c9f9a70d3afa98170dfea4c711118cf17c49b4cb8478323b499b5e
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/toolbar.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/tooltip.py
+    SHA256: b0fd6cb508d47626137bc5e896421717e9d04d06b652f32813174ea4b85915b8
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/tooltip.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/trackbar.py
+    SHA256: 4726fa1b63bc3088cc58328b0006ec1560081dca7ae2e19a111afb812742c4ee
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/trackbar.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/treeview.py
+    SHA256: ce955ea0d2fcd2835d889b358ce70a94a4097386e59a1905d8266c71289fa214
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/treeview.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/window_caption.py
+    SHA256: 2369671c718aaf927df07fe60a405652b19fbb6dcf687719d0bffed534dc4140
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/window_caption.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/window_face.py
+    SHA256: 7bafa9915256deae93b80fc460a668cf8ba2a68482646f1599e694408d3a01b1
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/window_face.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/window_separator.py
+    SHA256: b15700bc4a1a55cae247b2efd951bdde84ff17bb5aaaf7e45e74b8857e4c2afe
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/window_separator.py
+  - Path: plugins/ultimate/assets/dark/design/kuromado/window.py
+    SHA256: 949db4cc9dfa80c18430f481a1af66001b5424e5dba64659e1079f310db71376
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/kuromado/window.py
+  - Path: plugins/ultimate/assets/dark/design/web/__init__.py
+    SHA256: c3aa17ad3d541be12a6e89d33533e3350a6dd9b5c30735b8950593746c2b5fd5
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/web/__init__.py
+  - Path: plugins/ultimate/assets/dark/design/web/button.py
+    SHA256: ace2cee575f5a1b8c146290e66f0a3e8132271270006e0bac3a5eb69171fb299
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/web/button.py
+  - Path: plugins/ultimate/assets/dark/design/web/combobox.py
+    SHA256: 0282e95bb4501ad31330c2d0cc9f01f73bd4bf54e5f37089ab7c850778e20062
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/web/combobox.py
+  - Path: plugins/ultimate/assets/dark/design/web/const.py
+    SHA256: 61378b1b5e1e7eccf3c458dc30ffa7f2227d471af12d7600c985304dfab297df
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/web/const.py
+  - Path: plugins/ultimate/assets/dark/design/web/exedit.py
+    SHA256: 2d41eee983cc4561e7c5513d0c69893b5d1b5f4f6d3a6a7aa6f66ebfdb013138
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/web/exedit.py
+  - Path: plugins/ultimate/assets/dark/design/web/function.py
+    SHA256: cf1c2f54fa9ca9a875fc1b08e5e77fac86b76063ef4ec2354b670968da02ce4b
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/web/function.py
+  - Path: plugins/ultimate/assets/dark/design/web/header.py
+    SHA256: ca6232e42d7f46748c05bb7d7a0909dc550707eddb4e451b07ceba36aaa287e3
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/web/header.py
+  - Path: plugins/ultimate/assets/dark/design/web/include.py
+    SHA256: 2e1e73248f78c48e46f2462cd9c8f86c6a1ea137ad11acb3722b28aac9ce56a7
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/web/include.py
+  - Path: plugins/ultimate/assets/dark/design/web/menu_bar.py
+    SHA256: af7787cb1b59a5c7e4cbb8fb150cf18c643ed9f67322bda3de52f1bd0aa79067
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/web/menu_bar.py
+  - Path: plugins/ultimate/assets/dark/design/web/menu_popup.py
+    SHA256: 4b7b0cbb9b0a512def3d0fbb701726af71a0605335d8c5507da850d59a9cf9a5
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/web/menu_popup.py
+  - Path: plugins/ultimate/assets/dark/design/web/spin.py
+    SHA256: 6564f672bd387b66a74745a35630ada5de587f17f80114e3b8dd64eb8b761c6b
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/web/spin.py
+  - Path: plugins/ultimate/assets/dark/design/web/tab.py
+    SHA256: c65c25de7a83b88f6a28a6438a14effd08d01fa904a3e7f72c6aec97e7077c56
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/design/web/tab.py
+  - Path: plugins/ultimate/assets/dark/scheme/cobalt.json
+    SHA256: ad249a55437989aa8c382b535254ef9eaf69292bb7a5df95f376306eca5a0d77
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/cobalt.json
+  - Path: plugins/ultimate/assets/dark/scheme/CREDITS.md
+    SHA256: 6587456826640f2757a1c86e790915e5ffb5afeffd5fd44744dbc150b22fe98c
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/CREDITS.md
+  - Path: plugins/ultimate/assets/dark/scheme/gray.json
+    SHA256: 88bb37738aa8dc139a9251d56639641a3651843c2b9f6c7648494a1ff95f64c0
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/gray.json
+  - Path: plugins/ultimate/assets/dark/scheme/gray.py
+    SHA256: 6764faa05872501a8fe849be268ca6cf94091654a90d375b116861922a0982e0
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/gray.py
+  - Path: plugins/ultimate/assets/dark/scheme/guin.json
+    SHA256: 1bb2be7fb3182a3fbb2313d155fb228e32535bd4c10a96b7004567664801ec1e
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/guin.json
+  - Path: plugins/ultimate/assets/dark/scheme/kotonoha_akane.json
+    SHA256: 3fafab7bd04fb13d1a2c08398cbca80dba41aa0f8fa455def0d9fb49bd5913c7
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/kotonoha_akane.json
+  - Path: plugins/ultimate/assets/dark/scheme/kotonoha_akane.py
+    SHA256: 809b9da72d2c82e53fdb5e7b900bc7960f6b46bbd19dfee6ecdf0a26670bf141
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/kotonoha_akane.py
+  - Path: plugins/ultimate/assets/dark/scheme/kotonoha_aoi.json
+    SHA256: ed4ca6db192d86cabc2f52fd8e771a024ea7277310b80a46f312aa79b56d14ad
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/kotonoha_aoi.json
+  - Path: plugins/ultimate/assets/dark/scheme/kotonoha_aoi.py
+    SHA256: 63031cc7a9c3a12fa119ead436d66aa57baec1484c37128843f3045fa4218933
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/kotonoha_aoi.py
+  - Path: plugins/ultimate/assets/dark/scheme/maou_2chica.json
+    SHA256: 7bda427623b9d13efbf731f035285e96a070a5ec63a3a88da8d2c733404a8f28
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/maou_2chica.json
+  - Path: plugins/ultimate/assets/dark/scheme/maou_2chica.py
+    SHA256: d8869a168d9e7316dfb5ebf136b510420e9e97eb1aacd27c4d1ce16eab6ba74c
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/maou_2chica.py
+  - Path: plugins/ultimate/assets/dark/scheme/miku.json
+    SHA256: b4aeb5a494ff7c361dc8060c8fc90218aac6b6f383bd25bc5ee6c2441daf3866
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/miku.json
+  - Path: plugins/ultimate/assets/dark/scheme/miku.py
+    SHA256: fcc273e01207f24a1ee632dc47da5fcce9c4cf29f6db4754f5b255b63ed0fb26
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/miku.py
+  - Path: plugins/ultimate/assets/dark/scheme/mrojii.json
+    SHA256: e6b260e00615b705390bb1a089d2d0e39beb9a93dddb08e94d3e4b9246d3fdcd
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/mrojii.json
+  - Path: plugins/ultimate/assets/dark/scheme/mrojii.py
+    SHA256: e0846260d2539fff84ea10ec09170d2593b01d53451255c10dcb8c9f0c92a7c3
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/mrojii.py
+  - Path: plugins/ultimate/assets/dark/scheme/neon.json
+    SHA256: 661cace682527c012893ab647dbc9838469568aad92546cec12a1c2f33e31bec
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/neon.json
+  - Path: plugins/ultimate/assets/dark/scheme/old.adobe.json
+    SHA256: 46ab596619257902cbbbd78a83845035c61665e9cb9575c4420d8f72092996d9
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old.adobe.json
+  - Path: plugins/ultimate/assets/dark/scheme/old.astro.json
+    SHA256: 9e0106f2e9bfc19df5c0a9d95b9f25bfec6eab42487b5e71d532edd05eeb9d3b
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old.astro.json
+  - Path: plugins/ultimate/assets/dark/scheme/old.cherry.json
+    SHA256: 38f88bb55ba44661b4f56602502425ce76b09f82003f9c90f6c071a28bb34bae
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old.cherry.json
+  - Path: plugins/ultimate/assets/dark/scheme/old.discord.json
+    SHA256: 9d673ed1f458ee538d75c1a3d6309050cd15f770c05e615a026b7029f48d3196
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old.discord.json
+  - Path: plugins/ultimate/assets/dark/scheme/old.future.json
+    SHA256: 6e2da45da481b7001b6376f0aab951872435d9046f322d88c0b2a6af2b46ca43
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old.future.json
+  - Path: plugins/ultimate/assets/dark/scheme/old.kuromado.json
+    SHA256: 3d92747e167e1da68c994a103d2560a73824f7a5fd91cfa988f9bef1be6a3f2d
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old.kuromado.json
+  - Path: plugins/ultimate/assets/dark/scheme/old.lime.json
+    SHA256: 05fc52dc0f3ec2c9882a9df5f10a9a743287c3ca7950fa35231a9b57a5d88e51
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old.lime.json
+  - Path: plugins/ultimate/assets/dark/scheme/old.mina.json
+    SHA256: 353567c89038590ad7e6a4214b020203c7ed064db870bf5414022b177b91ba77
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old.mina.json
+  - Path: plugins/ultimate/assets/dark/scheme/old.pink.json
+    SHA256: 9855f9c187fa62ab65fc5164ad474c251e872b866a068ce1a734f2654155c467
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old.pink.json
+  - Path: plugins/ultimate/assets/dark/scheme/old.sky.json
+    SHA256: c7c46c8b3da331db8cea14bfca5a1f94aa4bb7701a0426a0a4a5860c5da8a940
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old.sky.json
+  - Path: plugins/ultimate/assets/dark/scheme/user.json
+    SHA256: 3038cac82cc23feb728eb7a873bbade5b41628fb730b3d585555f49704deee02
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/user.json
+  - Path: plugins/ultimate/assets/dark/scheme/user.py
+    SHA256: 3e7533f3abb1b095e7983b9eb70d7457e88cb52a2c496d1f5ded3984e029fcab
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/user.py
+  - Path: plugins/ultimate/assets/dark/scheme/vs.json
+    SHA256: 0572485eece70719b3eb4f2f9f9ad62da6d6da430ef9552e6608655f002e6e8e
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/vs.json
+  - Path: plugins/ultimate/assets/dark/scheme/x_kotonoha_aka_ao.json
+    SHA256: f0e3257d4fcd9f89ecaf5b72a04be5c5c40ba3f248b0cf4fb2252588ba61dcc0
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/x_kotonoha_aka_ao.json
+  - Path: plugins/ultimate/assets/dark/scheme/x_kotonoha_aka_ao.py
+    SHA256: 51e01ef179ad8fe44a03a78fb3077ce1d0296bb12e2ded1b020562854e13dde9
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/x_kotonoha_aka_ao.py
+  - Path: plugins/ultimate/assets/dark/scheme/x_kotonoha_ao_aka.json
+    SHA256: 11362bda73df7005b40a11a93c93898ad05eb407bf9f32a0304c237796601c33
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/x_kotonoha_ao_aka.json
+  - Path: plugins/ultimate/assets/dark/scheme/x_kotonoha_ao_aka.py
+    SHA256: d23082398947e069dbda97bcea24a28e40246a0f9ec23ddc973b9f30bc4db942
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/x_kotonoha_ao_aka.py
+  - Path: plugins/ultimate/assets/dark/scheme/x_yuzukizu_kizu_yuzu.json
+    SHA256: b91f5b89c900257d28c582310441ae0259467086e347821c0ae37b476eeb78a7
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/x_yuzukizu_kizu_yuzu.json
+  - Path: plugins/ultimate/assets/dark/scheme/x_yuzukizu_kizu_yuzu.py
+    SHA256: dacec959d602db6d395d8ec2df7f5c21ad38d29201d363ceb39493c73f98ccef
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/x_yuzukizu_kizu_yuzu.py
+  - Path: plugins/ultimate/assets/dark/scheme/x_yuzukizu_yuzu_kizu.json
+    SHA256: babd64c3ad7c38c27775f462b799c44bcebf46de6640ab97bbb7a66437b8b859
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/x_yuzukizu_yuzu_kizu.json
+  - Path: plugins/ultimate/assets/dark/scheme/x_yuzukizu_yuzu_kizu.py
+    SHA256: dfb2cbf9e154bb4286ddf38551d9419ddd43e3c4f8dd3b46b1f6adaa0150af36
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/x_yuzukizu_yuzu_kizu.py
+  - Path: plugins/ultimate/assets/dark/scheme/yuzukizu_akari.json
+    SHA256: b2cd4c050d462b622083b75e5f63bb4ab02c46bab8ac0845756a763cbafde972
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/yuzukizu_akari.json
+  - Path: plugins/ultimate/assets/dark/scheme/yuzukizu_akari.py
+    SHA256: e9b46751c8e4dc02820b946ec733c8d6bcc63c49d98605dc608403e392e3d88c
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/yuzukizu_akari.py
+  - Path: plugins/ultimate/assets/dark/scheme/yuzukizu_yukari.json
+    SHA256: 53b8133f08c331f1d525a72750b0338926ef1dc6b17a7e61be41508dfa2f8d3a
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/yuzukizu_yukari.json
+  - Path: plugins/ultimate/assets/dark/scheme/yuzukizu_yukari.py
+    SHA256: 59647e68ed710623ccfa6e58710b9a9277adaa2e9682252cf795801caf820e0b
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/yuzukizu_yukari.py
+  - Path: plugins/ultimate/assets/dark/scheme/zundamon.json
+    SHA256: 70e38595e2a59d98d81d5d0819066a44ab73f7074fb4c7c626580493b8810aa4
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/zundamon.json
+  - Path: plugins/ultimate/assets/dark/scheme/zundamon.py
+    SHA256: 3ea4de5c41b7586125db86ed138cc64429bfcefcb87ee0b35541c7fbdf6bab60
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/zundamon.py
+  - Path: plugins/ultimate/assets/dark/scheme/cobalt/__init__.py
+    SHA256: c07a16a45f36a1f54a2c33b74505e82c7d9a08aad9d4b758b4bbaff9370ea7f0
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/cobalt/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/cobalt/dark_mode.py
+    SHA256: c1cc2d6db188a36bf5b3b74031c9b850b4888e3ba62356fccfba82246c68ed4f
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/cobalt/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/guin/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/guin/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/guin/dark_mode.py
+    SHA256: 4bc4dd14ba08272f3aaa49f218a15c6ba16b036043a39caf3406b12ce029ab3b
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/guin/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/guin/guin.py
+    SHA256: 9f03dd6a0dd132d4a6bdbb1c56a6e5fe367a0388b0df373303474d5da8fb4d70
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/guin/guin.py
+  - Path: plugins/ultimate/assets/dark/scheme/guin/light_mode.py
+    SHA256: ad90a987aa091253966c7aa62c11929d73f9776ac26d5213dd4aaf037931376c
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/guin/light_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/neon/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/neon/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/neon/dark_mode.py
+    SHA256: bdfc2b908ab2354499bcd0ec164e7e835f79fe1ddaf3b0781a6b37dc1e87ac8e
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/neon/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/neon/light_mode.py
+    SHA256: 282fadfe1a1cfee1a18252d08977118b533422729163b5a7f73409f614fe0db2
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/neon/light_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/neon/neon.py
+    SHA256: 9f03dd6a0dd132d4a6bdbb1c56a6e5fe367a0388b0df373303474d5da8fb4d70
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/neon/neon.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/adobe/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/adobe/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/adobe/dark_mode.py
+    SHA256: 177d4e8e0f48f1a225be3bc69a86841804bc807cd9f1f6b5e8cebf3b1ba6a61f
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/adobe/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/adobe/light_mode.py
+    SHA256: a1a3e3fc8c05285820232fd9ef3102bd4848fbd40f3fa8a26cb2af6089e565ff
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/adobe/light_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/astro/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/astro/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/astro/dark_mode.py
+    SHA256: ba23bccaf74ddd93143e0712695e1949b3825788277abf203d1cadab3e3d5f50
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/astro/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/astro/light_mode.py
+    SHA256: 0bc62dad81ac4690fbe4f257826402520a8003161fe195e1e002a73f471ab7b9
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/astro/light_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/cherry/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/cherry/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/cherry/dark_mode.py
+    SHA256: 4daeb88d1671f12a64abc72772339afc9d6c9af0823ec18d87b6b45f141a6db0
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/cherry/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/cherry/light_mode.py
+    SHA256: 52f1f3e8996d1be1d88badcea0739102b29705ad63afbb05f73faeb7353450f5
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/cherry/light_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/darken_window/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/darken_window/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/darken_window/dark_mode.py
+    SHA256: 40846cc3fb2f5ed9a4aa06918409b468e393bd5106a932ea456a8fa4abb65771
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/darken_window/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/darken_window/light_mode.py
+    SHA256: 63c1d4aa659ebbd501bfcd1184a77a3529b76e734354a170da4499b8c3139021
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/darken_window/light_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/discord/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/discord/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/discord/dark_mode.py
+    SHA256: 617a0a29a191fab8de5767c6cd8e11cfdc563204b1a5cc59012e8f836a5d6ad2
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/discord/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/discord/light_mode.py
+    SHA256: d776351d4be8f096c02f639504fd2088d23acae252ec1ea51171c2fdf34de1f7
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/discord/light_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/future/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/future/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/future/dark_mode.py
+    SHA256: 747dda39c12881a9e7430b50b1147f3e8d6e294048011f11d7f82d5b8e45536b
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/future/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/future/light_mode.py
+    SHA256: 0903ebbb260f0d033a80978cc02a354b4966bea3f66c1939aa33003ed616a275
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/future/light_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/lime/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/lime/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/lime/dark_mode.py
+    SHA256: a1adbd3550876490d79950f563ee95f8ebcb4465902e8d9cda99a70c0e4abbb7
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/lime/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/lime/light_mode.py
+    SHA256: 15621fe0d68d5081def1606d633068affa0521c1ba2f8b6986b79e8e9da39ac3
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/lime/light_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/mina/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/mina/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/mina/dark_mode.py
+    SHA256: 3cb684ea52fc0c7a0c59ac6b174fce50dab42a08d86882e97d8641ace2b5dcab
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/mina/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/mina/light_mode.py
+    SHA256: 882e797036b30ee7111850949136a2c4f4d76ba4b1585ad50c0e998a8ddee5c1
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/mina/light_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/pink/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/pink/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/pink/dark_mode.py
+    SHA256: 21b2715f8648c571fc08414e59493137e9752c6312511f0c2e3503f477118b56
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/pink/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/pink/light_mode.py
+    SHA256: bec68f8ce652e84d6b89f41c96f9728902924e4cbb071750423e550df96c9935
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/pink/light_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/sky/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/sky/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/sky/dark_mode.py
+    SHA256: d44e92c4966588a29f75c8ede3cf541168206c323fbf934db4c637f441efb2f6
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/sky/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/old/sky/light_mode.py
+    SHA256: bd2b8ff0722fd8a901e248a6fc28712592ec7a4b1ea3588a68f13509ee1d21c7
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/old/sky/light_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/vs/__init__.py
+    SHA256: 75c101ef729911bee65303338e8be8de2c30dabfa6177c726f8a5fe321cf2574
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/vs/__init__.py
+  - Path: plugins/ultimate/assets/dark/scheme/vs/dark_mode.py
+    SHA256: 2afe23f3d422573188022c533a0596124c88eb5c86ad7b4687551e542d865d95
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/vs/dark_mode.py
+  - Path: plugins/ultimate/assets/dark/scheme/vs/light_mode.py
+    SHA256: 7f20ee1c4f52c225135b9e27c95d76ed97c27454974a2cd4a3f158d8367c89ea
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/scheme/vs/light_mode.py
+  - Path: plugins/ultimate/assets/dark/skin/brick.json
+    SHA256: 257faec3a2e7a5e4bec838e8895b2266790c316e4c09fb4775abcce64285205a
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/skin/brick.json
+  - Path: plugins/ultimate/assets/dark/skin/flat.json
+    SHA256: 366679654f090add54fb2ac04079196614494696c22371e24f85eb70ceb92685
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/skin/flat.json
+  - Path: plugins/ultimate/assets/dark/skin/kuromado.json
+    SHA256: eb331c78cd2be6d012301eef6586c1cc64adaf6bb44857fa19352f3b61811466
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/skin/kuromado.json
+  - Path: plugins/ultimate/assets/dark/skin/web.json
+    SHA256: 50d76c005fae68d41954a1d205111800bddb400c29b1ca640c0171019dd99362
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/skin/web.json
+  - Path: plugins/ultimate/assets/dark/skin/brick/__init__.py
+    SHA256: 2c63413a2edaf455ea71445b94c3ced0f21813dd16da22f5c71b69a8db6d4edc
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/skin/brick/__init__.py
+  - Path: plugins/ultimate/assets/dark/skin/flat/__init__.py
+    SHA256: f060e5ecb248f27b4c002193a93a76d51e7218484ca464731e0fcb2a22e9e1d4
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/skin/flat/__init__.py
+  - Path: plugins/ultimate/assets/dark/skin/kuromado/__init__.py
+    SHA256: 43b1c78eb24caa95a24782c1eb1f7d81dd9abe75a284df042b1d4c9d8cd33099
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/skin/kuromado/__init__.py
+  - Path: plugins/ultimate/assets/dark/skin/web/__init__.py
+    SHA256: 11aee4fa25755c83d077015f3b8bd753b4071d5360f3c52f8bfcfc395f37ac5b
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/skin/web/__init__.py
+  - Path: plugins/ultimate/assets/dark/utils/__init__.py
+    SHA256: 86c0f6a870c72edab57eac5118cd48a510d993e99730afd8b9b0e752393d3777
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/utils/__init__.py
+  - Path: plugins/ultimate/assets/dark/utils/color.py
+    SHA256: 2dec3c950f800f03569c46bb1a941936902607e9d1db284a2f5eb5fd2fcea361
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/utils/color.py
+  - Path: plugins/ultimate/assets/dark/utils/stuff.py
+    SHA256: 6b1d9fff59d14a1324f519e65899e4d2c0d474ce508127f7d591ebb03b598326
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/utils/stuff.py
+  - Path: plugins/ultimate/assets/dark/utils/stuffs/dark_tone.py
+    SHA256: 0e13bcb029dc69dc61a2bd668037bcd9adaa06fb2fd35d3e16143ad7e238167c
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/utils/stuffs/dark_tone.py
+  - Path: plugins/ultimate/assets/dark/utils/stuffs/light_tone.py
+    SHA256: a403f2e7272dd3bc67909b632dab41239e7cb8d0b695454397f1c06378fdc133
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/utils/stuffs/light_tone.py
+  - Path: plugins/ultimate/assets/dark/utils/stuffs/standard.py
+    SHA256: 0be2afefd86687c3c526154f2759b558b241eff61bd60f7d93866c2e2c82110f
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/utils/stuffs/standard.py
+  - Path: plugins/ultimate/assets/dark/utils/tones/__init__.py
+    SHA256: a86e653c7ff105996249e6a999e309253b8bffa14307d2ae6cf7a4279443d907
+    Install:
+      TargetPath: plugins/ultimate/assets/dark/utils/tones/__init__.py
+  - Path: plugins/ultimate/assets/default/audio_visualizer_ui.exe.json
+    SHA256: 5224bbfe5a81c7bf0711fd1274e19ebd76fa46f6d036d697e47de25439afbd47
+    Install:
+      TargetPath: plugins/ultimate/assets/default/audio_visualizer_ui.exe.json
+  - Path: plugins/ultimate/assets/default/audio_visualizer.aua.json
+    SHA256: a92e5d604b8d5003b404193955d3588d4362e73946f442ed11216b5e031c4989
+    Install:
+      TargetPath: plugins/ultimate/assets/default/audio_visualizer.aua.json
+  - Path: plugins/ultimate/assets/default/dark.aua.json
+    SHA256: b612bef10a3faf942d7b95f335ee4801802348d7ed4198a04a906549330bd198
+    Install:
+      TargetPath: plugins/ultimate/assets/default/dark.aua.json
+  - Path: plugins/ultimate/assets/default/dialog_size.aua.json
+    SHA256: b4593a05e7ba8721d0af9b000d9ca731171d2e7e52175a3e6f2a1b52690af7e7
+    Install:
+      TargetPath: plugins/ultimate/assets/default/dialog_size.aua.json
+  - Path: plugins/ultimate/assets/default/filer_ui.exe.json
+    SHA256: daa5237f8305667931e19e94219f10b5ad0a670e21f0fb3eac0f0655ca029fc4
+    Install:
+      TargetPath: plugins/ultimate/assets/default/filer_ui.exe.json
+  - Path: plugins/ultimate/assets/default/filer.aua.json
+    SHA256: d4160dd320f8a1d1c2584c7dcaa658d7fc98639a286f58a969a4b99dc20cd0f3
+    Install:
+      TargetPath: plugins/ultimate/assets/default/filer.aua.json
+  - Path: plugins/ultimate/assets/default/font_tree.aua.json
+    SHA256: 80e5147b57e7e89f76253283518013baf58182b20a7931547b20676e0cd78314
+    Install:
+      TargetPath: plugins/ultimate/assets/default/font_tree.aua.json
+  - Path: plugins/ultimate/assets/default/workspace.aua.json
+    SHA256: a1e1d9524853a49e71e4ed321fa5e29efea7f29aabedc0bfd5774e5292fc89a1
+    Install:
+      TargetPath: plugins/ultimate/assets/default/workspace.aua.json
+  - Path: plugins/ultimate/assets/ease_select/easing1.png
+    SHA256: e126e0a167f6f1d2771631254125861bd59faf9271d673bc2c9c729d6af81999
+    Install:
+      TargetPath: plugins/ultimate/assets/ease_select/easing1.png
+  - Path: plugins/ultimate/assets/ease_select/easing2.png
+    SHA256: b68a9d4b8e5315451e596ab0ae19f373b767a80d0718c7f806ce43ddcec997f2
+    Install:
+      TargetPath: plugins/ultimate/assets/ease_select/easing2.png
+  - Path: plugins/ultimate/assets/ease_select/easing3.png
+    SHA256: f7234fe1eea22711c254a0d793b3f1309b21d41be7785e58fd1d906c27c0b34e
+    Install:
+      TargetPath: plugins/ultimate/assets/ease_select/easing3.png
+  - Path: plugins/ultimate/assets/font_select/font_menu.txt
+    SHA256: 21bd4ffd6cb74633de0e9126b5b260a3939d9e031136b273e7d7f068ba24a89a
+    Install:
+      TargetPath: plugins/ultimate/assets/font_select/font_menu.txt
+  - Path: plugins/ultimate/assets/selector/install_script.ps1
+    SHA256: c3a883657e6a28f6f7c2d9b867ac89f5102987b52c0ff5fe9d92b4563bda5d39
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/install_script.ps1
+  - Path: plugins/ultimate/assets/selector/custom_object/oov/oov.tsv
+    SHA256: 61c495502a6c2ab519a0fd8c806641a30555ebe496c094b4012c1428418b923f
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/oov/oov.tsv
+  - Path: plugins/ultimate/assets/selector/custom_object/oov/oov.xlsx
+    SHA256: 8fd4c893d440310f6e325a1b0481fec6ffc4e1f7f65a26aaad4b77be3547df62
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/oov/oov.xlsx
+  - Path: plugins/ultimate/assets/selector/custom_object/σ軸/sigma_aviutl_scripts.cmd
+    SHA256: 9e49266aea8b4ae29a6fe2fce485b8a84ed02316a17960c4d19965e3414693ca
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/σ軸/sigma_aviutl_scripts.cmd
+  - Path: plugins/ultimate/assets/selector/custom_object/σ軸/σ軸.tsv
+    SHA256: bdc986fe16848064e2356e0dbaf80a24800fd2fc627b96b03309ad8fc8bb01e9
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/σ軸/σ軸.tsv
+  - Path: plugins/ultimate/assets/selector/custom_object/σ軸/σ軸.xlsx
+    SHA256: 5095dcfccfdd6435e190da205ab826bcae8cf3281af8fdeaa2b2f712ec34f5da
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/σ軸/σ軸.xlsx
+  - Path: plugins/ultimate/assets/selector/custom_object/さつき/@FIGURE.tsv
+    SHA256: edcd3f4b73baa82ec64dda87e8cbbee4f84dbaf3f32ae2fbd3e8d616203485d5
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/さつき/@FIGURE.tsv
+  - Path: plugins/ultimate/assets/selector/custom_object/さつき/@FIGURE.xlsx
+    SHA256: 7b6cc86c536ade4433d9938c144d49389c0bb396407771971bbdb6be3f49c01f
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/さつき/@FIGURE.xlsx
+  - Path: plugins/ultimate/assets/selector/custom_object/さつき/@LOAD.tsv
+    SHA256: 924f65dfd7c4e3660df259e74c9f18bfc13300fcac3b8039ad6b73c7d403641f
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/さつき/@LOAD.tsv
+  - Path: plugins/ultimate/assets/selector/custom_object/さつき/@LOAD.xlsx
+    SHA256: 8e15a820e4e0659460f7cf330bbb009e23bdf527fa2a38e6d9a9680be3ecc44e
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/さつき/@LOAD.xlsx
+  - Path: plugins/ultimate/assets/selector/custom_object/さつき/ANM_ssd.tsv
+    SHA256: c3a8d9b435887a458da71c87ac40f2277e4fa144946b7b86570f337b08ab6f69
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/さつき/ANM_ssd.tsv
+  - Path: plugins/ultimate/assets/selector/custom_object/さつき/ANM_ssd.xlsx
+    SHA256: 18d2608feb69412b4433940e528ba7178d53a92cd567c6da4524062f0a925f4d
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/さつき/ANM_ssd.xlsx
+  - Path: plugins/ultimate/assets/selector/custom_object/ティム/BarCode.cmd
+    SHA256: dacd5480b2fb03e5f452afa359cbb0db4526e1166c761be460ad99d724874f2e
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/ティム/BarCode.cmd
+  - Path: plugins/ultimate/assets/selector/custom_object/ティム/BezSpe.cmd
+    SHA256: 48217005766c0329ebff663a19acd2ebdf439a03a22969f94190d814cc90df21
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/ティム/BezSpe.cmd
+  - Path: plugins/ultimate/assets/selector/custom_object/ティム/ColAdj6.cmd
+    SHA256: 92f79b6928c345a39a4fcbe2b8071b1f31d4e5bb3659d8593d3e2dad48558532
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/ティム/ColAdj6.cmd
+  - Path: plugins/ultimate/assets/selector/custom_object/ティム/ConLine.cmd
+    SHA256: cb04a76c4036a16d93367bf64ccbd194e30903504f22842577da7994bf1e4345
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/ティム/ConLine.cmd
+  - Path: plugins/ultimate/assets/selector/custom_object/ティム/HevBunR.cmd
+    SHA256: 18df23b56fe00c311e53007aba5c256a3fff110053db5dd9e939096499908186
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/ティム/HevBunR.cmd
+  - Path: plugins/ultimate/assets/selector/custom_object/ティム/InkV2.cmd
+    SHA256: 92f2b2a512a252e36282b97b199c0bb1076021465b9b0dce288c860a31e80463
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/ティム/InkV2.cmd
+  - Path: plugins/ultimate/assets/selector/custom_object/ティム/LimpFr.cmd
+    SHA256: 22a3a04d16e021cbe3b9907f602c4101d7ac028241da7cb83a54de0f19e9eb19
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/ティム/LimpFr.cmd
+  - Path: plugins/ultimate/assets/selector/custom_object/ティム/moja2F.cmd
+    SHA256: fe1b9fdce096634afd0c77316aa7a7c3aaf371d32c2780040f3fa0dfbe37231e
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/ティム/moja2F.cmd
+  - Path: plugins/ultimate/assets/selector/custom_object/ティム/ティム.tsv
+    SHA256: 52b662925d0fd83905ddb1f0281d230ac31e12e5444daeeceb6079297fcc2cf5
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/ティム/ティム.tsv
+  - Path: plugins/ultimate/assets/selector/custom_object/ティム/ティム.xlsx
+    SHA256: 10ce899236326e3612936b7048b9851405f6067f17ff42b8a91cb926a60c2f17
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/ティム/ティム.xlsx
+  - Path: plugins/ultimate/assets/selector/custom_object/拡張編集/拡張編集.tsv
+    SHA256: 5529fd7f5ac55d3480a580e61dccb876407eb61f9772ca591726f371157e2cdf
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/拡張編集/拡張編集.tsv
+  - Path: plugins/ultimate/assets/selector/custom_object/拡張編集/拡張編集.xlsx
+    SHA256: 970ad5d3718f285a407655c581c0e859eb83cbef1e4ef66e8129dac7e642e660
+    Install:
+      TargetPath: plugins/ultimate/assets/selector/custom_object/拡張編集/拡張編集.xlsx
+  - Path: plugins/ultimate/assets/settings_browser/inspector.html
+    SHA256: b0cf4d8d9ff3901daef26a67b0b800aeb6be8b2d63c5864436ca470276e74c98
+    Install:
+      TargetPath: plugins/ultimate/assets/settings_browser/inspector.html
+  - Path: plugins/ultimate/assets/settings_browser/inspector/contents.js
+    SHA256: e775ae4059ab58d39e246ea8bfcdec276de619a068e56a3534b551e4ce844913
+    Install:
+      TargetPath: plugins/ultimate/assets/settings_browser/inspector/contents.js
+  - Path: plugins/ultimate/assets/settings_browser/inspector/main.css
+    SHA256: 66ee1d208c168eed62327c6c843fa1312c7fe6dd70348115131b4aad287807c5
+    Install:
+      TargetPath: plugins/ultimate/assets/settings_browser/inspector/main.css
+  - Path: plugins/ultimate/assets/settings_browser/inspector/main.js
+    SHA256: 49f874a670b9f8e2bd11b3a859d057bdbab1a87ab50f687d8f3eb586f2cab509
+    Install:
+      TargetPath: plugins/ultimate/assets/settings_browser/inspector/main.js
+  - Path: plugins/ultimate/assets/settings_browser/inspector/table_check.js
+    SHA256: c328bd5f4887313a7683a7091b06bf5aa71bc109255498aee0ce19cd1bf63292
+    Install:
+      TargetPath: plugins/ultimate/assets/settings_browser/inspector/table_check.js
+  - Path: plugins/ultimate/assets/settings_browser/inspector/table_track.js
+    SHA256: b1326383e69d15cd1305b53e09aa219ea88cde59fe60066cf86a32e95ef1fff5
+    Install:
+      TargetPath: plugins/ultimate/assets/settings_browser/inspector/table_track.js
+  - Path: plugins/ultimate/assets/settings_browser/inspector/table.js
+    SHA256: da57c61b3836043866ecfb96a880524b7ca461f83d2bba33068f86b7bd6826fe
+    Install:
+      TargetPath: plugins/ultimate/assets/settings_browser/inspector/table.js
+  - Path: plugins/ultimate/assets/settings_browser/inspector/utils.js
+    SHA256: 6f19df37ecb232f8edb5e30ef66469e6b2e6089e5b109e1fc7717a0f94c9ada1
+    Install:
+      TargetPath: plugins/ultimate/assets/settings_browser/inspector/utils.js
+  - Path: plugins/ultimate/assets/simple_dark/aviutl_dark.exe.manifest
+    SHA256: 24ca12495a21cfd31071d6cf128cc7f1398a4e8aa10bf1be9a533cc53d3c201b
+    Install:
+      TargetPath: plugins/ultimate/assets/simple_dark/aviutl_dark.exe.manifest
+  - Path: plugins/ultimate/assets/simple_dark/custom_color.conf
+    SHA256: 54b1c1fc1d88ffcb0238ccd13671cec4e207e2a4ff5fcb0541b8a0e92dc2363b
+    Install:
+      TargetPath: plugins/ultimate/assets/simple_dark/custom_color.conf
+  - Path: plugins/ultimate/assets/simple_dark/style.conf
+    SHA256: 82fc4bd7096b66be3d6e6be3c49dccc9f4278456e67e002482a2543ffa461ef3
+    Install:
+      TargetPath: plugins/ultimate/assets/simple_dark/style.conf
+  - Path: plugins/ultimate/config/default/audio_visualizer_ui.exe.json
+    SHA256: 5224bbfe5a81c7bf0711fd1274e19ebd76fa46f6d036d697e47de25439afbd47
+    Install:
+      TargetPath: plugins/ultimate/config/default/audio_visualizer_ui.exe.json
+  - Path: plugins/ultimate/config/default/audio_visualizer.aua.json
+    SHA256: 0a3bf4487fb3ecddbffd7f8af5245600a7db4f9af5b5ab171ec6dfd5517bc735
+    Install:
+      TargetPath: plugins/ultimate/config/default/audio_visualizer.aua.json
+  - Path: plugins/ultimate/config/default/clipboard_viewer.aua.json
+    SHA256: c53eaa35f0033258188679a062bf892e24cd4e36ac2dd766a8b603993d456971
+    Install:
+      TargetPath: plugins/ultimate/config/default/clipboard_viewer.aua.json
+  - Path: plugins/ultimate/config/default/color_code.aua.json
+    SHA256: 872583caffdb0691f05ee2db9aa2c25346c421d2202a002ad18b6451ab656734
+    Install:
+      TargetPath: plugins/ultimate/config/default/color_code.aua.json
+  - Path: plugins/ultimate/config/default/dark.aua.json
+    SHA256: 85183ed9b34dd78189df39a91dd1196d6f9d511fa82bf0c2df2a858b22f5e2a8
+    Install:
+      TargetPath: plugins/ultimate/config/default/dark.aua.json
+  - Path: plugins/ultimate/config/default/dialog_size.aua.json
+    SHA256: 438a7c918ffaaab273ad741bac5bdc264f1bbd2bde59b5269363d7370bf1b9db
+    Install:
+      TargetPath: plugins/ultimate/config/default/dialog_size.aua.json
+  - Path: plugins/ultimate/config/default/ease_select_ui.exe.json
+    SHA256: 74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b
+    Install:
+      TargetPath: plugins/ultimate/config/default/ease_select_ui.exe.json
+  - Path: plugins/ultimate/config/default/editbox_tweaker.aua.json
+    SHA256: 61b846f8479b0cb83774791fc56dfa6974357cf269ad04c059286974b66e3d1c
+    Install:
+      TargetPath: plugins/ultimate/config/default/editbox_tweaker.aua.json
+  - Path: plugins/ultimate/config/default/exedit_tweaker.aua.json
+    SHA256: 8cee322ea2dc903a5f83058fd6548804200d277042daa6b71b87f55d15b1bc1f
+    Install:
+      TargetPath: plugins/ultimate/config/default/exedit_tweaker.aua.json
+  - Path: plugins/ultimate/config/default/filer_ui.exe.json
+    SHA256: bc10166e38c7ad3bbe004110b97a718d90bb4e6f321740f4e8b330a2b93af890
+    Install:
+      TargetPath: plugins/ultimate/config/default/filer_ui.exe.json
+  - Path: plugins/ultimate/config/default/filer.aua.json
+    SHA256: 6c6d69c6dba6ba947b6c226ec732ee0ec05a8564bbc59d7f88221287165512c6
+    Install:
+      TargetPath: plugins/ultimate/config/default/filer.aua.json
+  - Path: plugins/ultimate/config/default/filter_copy.aua.json
+    SHA256: 74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b
+    Install:
+      TargetPath: plugins/ultimate/config/default/filter_copy.aua.json
+  - Path: plugins/ultimate/config/default/filter_drag.aua.json
+    SHA256: b83fce3527ad6238ccf7cb37b5b866863727636c7863a3bb9c3effdaa8dab161
+    Install:
+      TargetPath: plugins/ultimate/config/default/filter_drag.aua.json
+  - Path: plugins/ultimate/config/default/font_preview.aua.json
+    SHA256: 1bff149d907b529985b88f3218c6cdcd26f697bbc9a3b567343daf094c347449
+    Install:
+      TargetPath: plugins/ultimate/config/default/font_preview.aua.json
+  - Path: plugins/ultimate/config/default/font_select.aua.json
+    SHA256: 7f8d518288a42d44fe7eafe1840b8c0f6e29b29e95ebc5f466851a26e4bae278
+    Install:
+      TargetPath: plugins/ultimate/config/default/font_select.aua.json
+  - Path: plugins/ultimate/config/default/font_tree.aua.json
+    SHA256: 2494a1a04a17f26f5395d4e3d59c26a8d659dc4575513535aa0ce6888c2d0e7b
+    Install:
+      TargetPath: plugins/ultimate/config/default/font_tree.aua.json
+  - Path: plugins/ultimate/config/default/image_export.aua.json
+    SHA256: 9baa6b617e0cd493565b9f7951affed58837a59fa8d468b09c971fcd62e189b0
+    Install:
+      TargetPath: plugins/ultimate/config/default/image_export.aua.json
+  - Path: plugins/ultimate/config/default/item_align.aua.json
+    SHA256: a73b9e1e8ddf82bb4f6e2874351bd9e894f24e9a6c06c0ff80b27b46f15b4c03
+    Install:
+      TargetPath: plugins/ultimate/config/default/item_align.aua.json
+  - Path: plugins/ultimate/config/default/item_copy.aua.json
+    SHA256: c1dd5f09a13817e63d59939eb16fc5a40e97b346d71e67f135bf10e425fe4f76
+    Install:
+      TargetPath: plugins/ultimate/config/default/item_copy.aua.json
+  - Path: plugins/ultimate/config/default/item_wave.aua.json
+    SHA256: e6a346f25a224c2cc9284e09cb9cceb28a17bc8634daa3e890f8c0ff15ab8767
+    Install:
+      TargetPath: plugins/ultimate/config/default/item_wave.aua.json
+  - Path: plugins/ultimate/config/default/last_frame.aua.json
+    SHA256: 363bb4f2f838911ea97cd4a30fe6dfa857fa9feed8ada7e4584f729cf64ab7b3
+    Install:
+      TargetPath: plugins/ultimate/config/default/last_frame.aua.json
+  - Path: plugins/ultimate/config/default/namecage.aua.json
+    SHA256: 13fae9b27e58d5e0a90b8122b3e1114e718d3ca339b6e3b7bdd918a00a2df5ca
+    Install:
+      TargetPath: plugins/ultimate/config/default/namecage.aua.json
+  - Path: plugins/ultimate/config/default/note.aua.json
+    SHA256: 1d21d5455ce8696f85cb31ae96b4b84d6e4b1fbeb00fd74cf08b8c3be8743de8
+    Install:
+      TargetPath: plugins/ultimate/config/default/note.aua.json
+  - Path: plugins/ultimate/config/default/one_for_text.aua.json
+    SHA256: 227a5490ac6875a439cb9c527ac02ba2fb82f35c425e6b81ec917e52c0343dae
+    Install:
+      TargetPath: plugins/ultimate/config/default/one_for_text.aua.json
+  - Path: plugins/ultimate/config/default/optima.aua.json
+    SHA256: c37e45ec52fb60dbd6918b6ef9e3c9a65881c9024d9f4de8ae768a444ec6334f
+    Install:
+      TargetPath: plugins/ultimate/config/default/optima.aua.json
+  - Path: plugins/ultimate/config/default/output_check.aua.json
+    SHA256: f2a2cb18c9be915327b15447efc7d592943fd998a819b422dc2456a519ade46b
+    Install:
+      TargetPath: plugins/ultimate/config/default/output_check.aua.json
+  - Path: plugins/ultimate/config/default/reboot.aua.json
+    SHA256: b15f8ecaf6cc378008b0100b4549bcfc0e057908dc42153e23078a9dd819b1d8
+    Install:
+      TargetPath: plugins/ultimate/config/default/reboot.aua.json
+  - Path: plugins/ultimate/config/default/scene_select.aua.json
+    SHA256: 379e83bca79c337644c854dd67823ccf38907408f16c7d8da7bdb333efaabe89
+    Install:
+      TargetPath: plugins/ultimate/config/default/scene_select.aua.json
+  - Path: plugins/ultimate/config/default/settings_browser.aua.json
+    SHA256: cad2b36c7c0fc627e3331363ff601c95b089b0df7e282c45d7c6c85eec859cc8
+    Install:
+      TargetPath: plugins/ultimate/config/default/settings_browser.aua.json
+  - Path: plugins/ultimate/config/default/text_drop.aua.json
+    SHA256: 26a693b51c191513bb0b2fd41eaf793f937950f26aef8085700abd1c67fcc3fa
+    Install:
+      TargetPath: plugins/ultimate/config/default/text_drop.aua.json
+  - Path: plugins/ultimate/config/default/text_split.aua.json
+    SHA256: 4d08df1c3e8913633d53e2ce99e4365a2fa608ad511193f9eafc7cde515ab687
+    Install:
+      TargetPath: plugins/ultimate/config/default/text_split.aua.json
+  - Path: plugins/ultimate/config/default/ultimate.auf.json
+    SHA256: eca82c02aa176483d3f39bb486b99b052f63e7b7bcdbda3fe962dc813bf2ec6e
+    Install:
+      TargetPath: plugins/ultimate/config/default/ultimate.auf.json
+  - Path: plugins/ultimate/config/default/workspace.aua.json
+    SHA256: b0929c2a640ff2f9d3fbd0c596decdfa510d4d811a908766865cba22d9b43664
+    Install:
+      TargetPath: plugins/ultimate/config/default/workspace.aua.json
+  - Path: plugins/ultimate/config/default/zoom_select.aua.json
+    SHA256: d1f60b841af5a844b599c8e9b4f6cf83e2913079f5822b193fd9da81707396f9
+    Install:
+      TargetPath: plugins/ultimate/config/default/zoom_select.aua.json
+  - Path: plugins/ultimate/module/audio_visualizer_ui.exe
+    SHA256: 1344425aa802309c51bb170745e6f25a6468feaf7e699f440adbc7af8f2c812c
+    Install:
+      TargetPath: plugins/ultimate/module/audio_visualizer_ui.exe
+      Method: Copy
+  - Path: plugins/ultimate/module/audio_visualizer.aua
+    SHA256: ccdd86df0cdc7df9bb3c42664eebf6640a1ef9bf72dddd9b8c4d206bfe862417
+    Install:
+      TargetPath: plugins/ultimate/module/audio_visualizer.aua
+  - Path: plugins/ultimate/module/clipboard_viewer.aua
+    SHA256: 6e0e2805a6859a83bf2670f7c6fe50b5a128242c58336b11636cf7c1a086254c
+    Install:
+      TargetPath: plugins/ultimate/module/clipboard_viewer.aua
+  - Path: plugins/ultimate/module/color_code.aua
+    SHA256: 82f2cede8751de306d2bd2c91979a28eb08a1dfffbec7e4b70d6dd40a710d9d4
+    Install:
+      TargetPath: plugins/ultimate/module/color_code.aua
+  - Path: plugins/ultimate/module/dark.aua
+    SHA256: 85e8aa6501b3976380f59db5758907c7472aeac9324ea7ffc9e7b36fd2a5feae
+    Install:
+      TargetPath: plugins/ultimate/module/dark.aua
+  - Path: plugins/ultimate/module/DarkenWindow.aul
+    SHA256: b5b62af891cabe97dc7830ff6da000b91e7711520a70d62d9b85d3ffa291c6fb
+    Install:
+      TargetPath: plugins/ultimate/module/DarkenWindow.aul
+  - Path: plugins/ultimate/module/dialog_position.aua
+    SHA256: 8f87a7b6a0a2ac4da4cc088107fe00bc1ac5c29649ff914e1e1e79bb34c3dd98
+    Install:
+      TargetPath: plugins/ultimate/module/dialog_position.aua
+  - Path: plugins/ultimate/module/dialog_size.aua
+    SHA256: cbb9450c99915877b61c8405052d691e8bad1c185e2562d9b9a0efab18493633
+    Install:
+      TargetPath: plugins/ultimate/module/dialog_size.aua
+  - Path: plugins/ultimate/module/dirty_check.aua
+    SHA256: 25f183901a48023491fd81fc9561653be7602d211b4bccd72e42dd1956c026d9
+    Install:
+      TargetPath: plugins/ultimate/module/dirty_check.aua
+  - Path: plugins/ultimate/module/ease_select_ui.exe
+    SHA256: 8bb04146c87c9d70aee598fc9e0c919f7abea916e8296bb6c369c71c8cc62dac
+    Install:
+      TargetPath: plugins/ultimate/module/ease_select_ui.exe
+      Method: Copy
+  - Path: plugins/ultimate/module/ease_select.aua
+    SHA256: 1cd7a9d99ae4ba94fd003b5c8ce3e0a3fe7473acd4b4f45e25ae8f49998e1bdf
+    Install:
+      TargetPath: plugins/ultimate/module/ease_select.aua
+  - Path: plugins/ultimate/module/editbox_tweaker.aua
+    SHA256: 62682a929b6f512324722b846d2f8f70288179d5f8038ffdbfb1a93257e72a09
+    Install:
+      TargetPath: plugins/ultimate/module/editbox_tweaker.aua
+  - Path: plugins/ultimate/module/exedit_tweaker.aua
+    SHA256: 46e02b79bf852a6d9906d189a80b51e6001721a4422b42ae882d48e038492cca
+    Install:
+      TargetPath: plugins/ultimate/module/exedit_tweaker.aua
+  - Path: plugins/ultimate/module/filer_ui.exe
+    SHA256: bdfcd4ddfd2965ae3339e23ad005a887ec5bdb20eb3aa8b5ffe68bf6eee11736
+    Install:
+      TargetPath: plugins/ultimate/module/filer_ui.exe
+      Method: Copy
+  - Path: plugins/ultimate/module/filer.aua
+    SHA256: 4d1dde155a91c6ac36a8808c8cf15c7fc938ec6c9c6ada20f79f5ce8c54b098a
+    Install:
+      TargetPath: plugins/ultimate/module/filer.aua
+  - Path: plugins/ultimate/module/filter_copy.aua
+    SHA256: 89357215de2fef420f509a25c82eee24140cfed968fdba90c1342c7184ba9fa8
+    Install:
+      TargetPath: plugins/ultimate/module/filter_copy.aua
+  - Path: plugins/ultimate/module/filter_drag.aua
+    SHA256: 9dd190147a807aa613215e8e8b6af36ecfb8e8b0d727209331b144f1b4eda5ff
+    Install:
+      TargetPath: plugins/ultimate/module/filter_drag.aua
+  - Path: plugins/ultimate/module/filter_relocate.aua
+    SHA256: 2926c61e44a21ceb322eefd6679e0ff90f7ef5dbe0195f7f31030a345a257d51
+    Install:
+      TargetPath: plugins/ultimate/module/filter_relocate.aua
+  - Path: plugins/ultimate/module/font_preview.aua
+    SHA256: 82a38400debc82a9afa814b2f70a36b52dbc8b051d1471a471f4e8814e296d7a
+    Install:
+      TargetPath: plugins/ultimate/module/font_preview.aua
+  - Path: plugins/ultimate/module/font_select.aua
+    SHA256: 88b0d117d8f3c0e900b98694417563d84af1d31a1bbd532808118cec6a09dc11
+    Install:
+      TargetPath: plugins/ultimate/module/font_select.aua
+  - Path: plugins/ultimate/module/font_tree.aua
+    SHA256: 333120120ed95e013de8efaf5f4eea9155f5987660ed7b800bb8a8ba3e9a23bb
+    Install:
+      TargetPath: plugins/ultimate/module/font_tree.aua
+  - Path: plugins/ultimate/module/image_export.aua
+    SHA256: e8d514ecd34b240cd7409dc098d9c87c681b9e221cd77a9093217c415e65be01
+    Install:
+      TargetPath: plugins/ultimate/module/image_export.aua
+  - Path: plugins/ultimate/module/item_affine.aua
+    SHA256: 1ee30c2a6a8dd0a9450b92bc3d9aac778b79381c6f0bd6a388719c58f83ef6cf
+    Install:
+      TargetPath: plugins/ultimate/module/item_affine.aua
+  - Path: plugins/ultimate/module/item_align.aua
+    SHA256: 33c6bb8bbe56ced77f4f9beb2156532966010bb7ee7961779368fb5b148ebf27
+    Install:
+      TargetPath: plugins/ultimate/module/item_align.aua
+  - Path: plugins/ultimate/module/item_copy.aua
+    SHA256: 85297c3595c3688fa043d4091a4031993d3ceb1102d2dcb431c601ce6eaac8ac
+    Install:
+      TargetPath: plugins/ultimate/module/item_copy.aua
+  - Path: plugins/ultimate/module/item_wave.aua
+    SHA256: 18bfce049fcfe177d662011ff99a387f77f3803d57214c95cf05b7f8ece7e38a
+    Install:
+      TargetPath: plugins/ultimate/module/item_wave.aua
+  - Path: plugins/ultimate/module/last_frame.aua
+    SHA256: cb410577a8463792b70099097d99b83526a46163365df6ae4468ed1666a5c023
+    Install:
+      TargetPath: plugins/ultimate/module/last_frame.aua
+  - Path: plugins/ultimate/module/local_web_app.exe
+    SHA256: 0fdab0fa220c8446baf6a2867c6a6403f789f7026c00f49a54ad5234254c3e08
+    Install:
+      TargetPath: plugins/ultimate/module/local_web_app.exe
+      Method: Copy
+  - Path: plugins/ultimate/module/namecage.aua
+    SHA256: d28fa16935747593a96d3f221916f8a9e9e6ee2c74b05c427ce78100c3b5cec5
+    Install:
+      TargetPath: plugins/ultimate/module/namecage.aua
+  - Path: plugins/ultimate/module/note.aua
+    SHA256: 675cf91ba0b2002d44c76177410dfcaf419016e1bff3f12a5b8e45a7d9f1eca5
+    Install:
+      TargetPath: plugins/ultimate/module/note.aua
+  - Path: plugins/ultimate/module/optima.aua
+    SHA256: ac011e0c139dcf0da89734a87d5453ad13d39de31948b33d1690441f97e69080
+    Install:
+      TargetPath: plugins/ultimate/module/optima.aua
+  - Path: plugins/ultimate/module/output_check.aua
+    SHA256: 3e94e7c8c307f098c508dff962db1bfdf3892b6a92e0457bec67a71cc9da01a7
+    Install:
+      TargetPath: plugins/ultimate/module/output_check.aua
+  - Path: plugins/ultimate/module/reboot.aua
+    SHA256: c8c1d9923230ac868efe289c504243df4dcdeef7baab764dcd27b569e7f15404
+    Install:
+      TargetPath: plugins/ultimate/module/reboot.aua
+  - Path: plugins/ultimate/module/reboot.exe
+    SHA256: 4ad534218569ab00f17b4032f4840e142d35948d19e8be0d15bc455105d9489f
+    Install:
+      TargetPath: plugins/ultimate/module/reboot.exe
+      Method: Copy
+  - Path: plugins/ultimate/module/scene_select.aua
+    SHA256: e78887990ca2cc1438d44f07976516a9138a3415e89f3af2c48c433160548b15
+    Install:
+      TargetPath: plugins/ultimate/module/scene_select.aua
+  - Path: plugins/ultimate/module/selector.aua
+    SHA256: f2c0015d530febe1b2a31156f25ba5abd603ab9e6e1fae853789846362f4c30c
+    Install:
+      TargetPath: plugins/ultimate/module/selector.aua
+  - Path: plugins/ultimate/module/settings_browser.aua
+    SHA256: 4a61f969d141ffe49963ad2d08fa03be02c18154a6adb5d252fa7182b1320d98
+    Install:
+      TargetPath: plugins/ultimate/module/settings_browser.aua
+  - Path: plugins/ultimate/module/simple_dark.aua
+    SHA256: 9d80659bf768cc772cba683c2e4ad550511a08c420e7635b30510ed0b2466cb0
+    Install:
+      TargetPath: plugins/ultimate/module/simple_dark.aua
+  - Path: plugins/ultimate/module/slimming.aua
+    SHA256: 1f06c2587df6ad76551b519a4c115a49a37c557d3154265888f498be635056f6
+    Install:
+      TargetPath: plugins/ultimate/module/slimming.aua
+  - Path: plugins/ultimate/module/text_collect.aua
+    SHA256: 61daae5a27290d82a024d4b92ebd07db83c0fb04cbd29b54bb7a49168d819c57
+    Install:
+      TargetPath: plugins/ultimate/module/text_collect.aua
+  - Path: plugins/ultimate/module/text_drop.aua
+    SHA256: 2bf2fd452493b4694bcb731546279b13f74aeb5cd45651fea738e72509c39037
+    Install:
+      TargetPath: plugins/ultimate/module/text_drop.aua
+  - Path: plugins/ultimate/module/text_editor.aua
+    SHA256: 69733fdfd2742e0bf8088ffb680fc7836344880746569a256db672e8c84de3ce
+    Install:
+      TargetPath: plugins/ultimate/module/text_editor.aua
+  - Path: plugins/ultimate/module/text_split.aua
+    SHA256: a76323eaf91c40cebe9e5d03eef5e4e8aebe9f20048b6d87b25c83a29878873a
+    Install:
+      TargetPath: plugins/ultimate/module/text_split.aua
+  - Path: plugins/ultimate/module/timeline_map.aua
+    SHA256: ddf32afbe8e01e70d8ba5a3425fe6ab9d1fc44800c50bd2424924a94ed43c329
+    Install:
+      TargetPath: plugins/ultimate/module/timeline_map.aua
+  - Path: plugins/ultimate/module/volume_meter.aua
+    SHA256: d3158cc73af42b64d585fa7d23b69c0aaf31331d01476f219bb4689a7b99f271
+    Install:
+      TargetPath: plugins/ultimate/module/volume_meter.aua
+  - Path: plugins/ultimate/module/WebView2Loader.dll
+    SHA256: 64242980e4c4c125f91056589bea141cfc9218a9c667bc1d5b14b5a165e78000
+    Install:
+      TargetPath: plugins/ultimate/module/WebView2Loader.dll
+  - Path: plugins/ultimate/module/workspace.aua
+    SHA256: e394a4f5ed991ebeff821f202be9f5776e888c836044118c82f8f53998e16d94
+    Install:
+      TargetPath: plugins/ultimate/module/workspace.aua
+  - Path: plugins/ultimate/module/zoom_select.aua
+    SHA256: c2b3660a121eaaf048b69065920f24979ddf2c3141c1db0cd2500244ee95b0d1
+    Install:
+      TargetPath: plugins/ultimate/module/zoom_select.aua
+  - Path: plugins/ultimate/module/x64/item_wave_reader.exe
+    SHA256: 3dc5eeacdbc0f10cce3f363166bba9afb0510b96e3069fe5b96838c5cb4b6ee9
+    Install:
+      TargetPath: plugins/ultimate/module/x64/item_wave_reader.exe
+      Method: Copy
+  - Path: plugins/ultimate/ui/patch.aulの設定.html_local
+    SHA256: 8bcaca5115cae1b3744a4b00dba0ec5d6d37fb6b83ffbe253ea9ec2e6e1ddec2
+    Install:
+      TargetPath: plugins/ultimate/ui/patch.aulの設定.html_local
+  - Path: plugins/ultimate/ui/アルティメットプラグインの設定.html_local
+    SHA256: 1c66cf63ec098f584771b68fe4baaea91bac87084c4818e6106611410dc3286d
+    Install:
+      TargetPath: plugins/ultimate/ui/アルティメットプラグインの設定.html_local
+  - Path: plugins/ultimate/ui/patch.aul.config/patch.aul.css
+    SHA256: e62396fc24cdb4f5b88ede97001dee1b9c9b999eb3a458ec977717a98850e9ac
+    Install:
+      TargetPath: plugins/ultimate/ui/patch.aul.config/patch.aul.css
+  - Path: plugins/ultimate/ui/patch.aul.config/patch.aul.js
+    SHA256: d1474c4e20d592d503b997b834d1f75dc5124d6a276f770c82fa2f1cdf0df6d6
+    Install:
+      TargetPath: plugins/ultimate/ui/patch.aul.config/patch.aul.js
+Plugins:
+- Name: アルティメットプラグイン
+  Information: アルティメットプラグイン r118
+  Type: Filter
+  InstallPath: plugins/ultimate.auf
+- Name: アルティメットプラグイン(音声)
+  Information: アルティメットプラグイン(音声) r118
+  Type: Filter
+  InstallPath: plugins/ultimate.auf
+ManifestVersion: 0.3.0
