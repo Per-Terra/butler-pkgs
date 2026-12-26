@@ -1,0 +1,237 @@
+# Created using CreateManifest.ps1 v0.3.0
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Per-Terra/butler-pkgs/main/schemas/JSON/manifest/0.3.0.json
+
+Identifier: VCEEnc
+Version: "9.19"
+ReleaseDate: 2026-09-26
+Section: Plugin/Output
+Replaces:
+- ffmpegOut
+- NVEnc
+- QSVEnc
+- svtAV1guiEx
+- VVenCguiEx
+- x264guiEx
+- x265guiEx
+InstalledSize: 270973093
+Developer:
+- rigaya
+Description: |-
+  AMDのVCE(VideoCodecEngine)を使用してエンコードを行う出力プラグイン
+  VCEによるハードウェア高速エンコードを目指します。
+Website:
+- https://github.com/rigaya/VCEEnc
+Files:
+- SourceUrl: https://github.com/rigaya/VCEEnc/releases/download/9.19/Aviutl_VCEEnc_9.19.zip
+  SHA256: 6190e92c27e7ef276ee03ed7420d1fdd7ade2ac67826f2cc04639114e85c45b6
+  Files:
+  - Path: VCEEnc_readme.txt
+    SHA256: 01c2de75d8a1c296deac3b8b4fcc7338c5b82d9db138f2ba2870510201203099
+  - Path: exe_files/auo_check_fileopen.exe
+    SHA256: 68a886445f034e37e41c6a00068d54f156a34ab979bb9228a13586a3ba7f431d
+    Install:
+      TargetPath: exe_files/auo_check_fileopen.exe
+      Method: Copy
+  - Path: exe_files/auo_setup.exe
+    SHA256: c7e6ae1fe2ad11e54d8d0e884f888511de1a8ce0e3bee3505321d0d482dac9bb
+    Install:
+      TargetPath: exe_files/auo_setup.exe
+      Method: Copy
+  - Path: exe_files/auo_setup.ini
+    SHA256: 19bd7fd8f7320e137cdf58e08a314e64153dc8e809778f289e0316b31761bce1
+    Install:
+      TargetPath: exe_files/auo_setup.ini
+      ConfFile: true
+  - Path: exe_files/auo_setup2.exe
+    SHA256: 69e1881dcc23c16fd37cfa1841ed9c84597cc6c48f36b5b998d87b5d2a8fdadb
+    Install:
+      TargetPath: exe_files/auo_setup2.exe
+      Method: Copy
+  - Path: exe_files/check_dotnet.dll
+    SHA256: 2ab0a033135115226a1ac0303ee1dd262d69d73a5d9328afb525c6e1b8c785eb
+    Install:
+      TargetPath: exe_files/check_dotnet.dll
+  - Path: exe_files/check_vc.dll
+    SHA256: 89249fb85c4738eb0b31956a99731984e721ccfc1a6c2031954c4185fa1e335e
+    Install:
+      TargetPath: exe_files/check_vc.dll
+  - Path: exe_files/ndp48-web.exe
+    SHA256: 0bba3094588c4bfec301939985222a20b340bf03431563dec8b2b4478b06fffa
+    Install:
+      TargetPath: exe_files/ndp48-web.exe
+      Method: Copy
+  - Path: exe_files/ndp48-x86-x64-allos-jpn.exe
+    SHA256: ce919a4f10e9efaa5746f67669d3b31ccd9274699331b8a0e34e0bfa23b28ee8
+    Install:
+      TargetPath: exe_files/ndp48-x86-x64-allos-jpn.exe
+      Method: Copy
+  - Path: exe_files/VC_redist.x86.exe
+    SHA256: 0c09f2611660441084ce0df425c51c11e147e6447963c3690f97e0b25c55ed64
+    Install:
+      TargetPath: exe_files/VC_redist.x86.exe
+      Method: Copy
+  - Path: exe_files/VCEEncC/x64/avcodec-63.dll
+    SHA256: 40b7c0b7acc94a80473f6fa00bffa20edf7433c7e8c61543f8b92af540956a2d
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/avcodec-63.dll
+  - Path: exe_files/VCEEncC/x64/avdevice-63.dll
+    SHA256: f66e6bdb496d0c1b07f8da715b51361aa12889400c993c02bde331b272e25164
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/avdevice-63.dll
+  - Path: exe_files/VCEEncC/x64/avfilter-12.dll
+    SHA256: 7fd0b41049e86cdd2966f2c82fa6b90a7acbb34a2a6982c12e6881b4f3a822dc
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/avfilter-12.dll
+  - Path: exe_files/VCEEncC/x64/avformat-63.dll
+    SHA256: 407b816470a6d3f8bdc771bd84d02ef52f003f22e308f127a8dfb900717fe14d
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/avformat-63.dll
+  - Path: exe_files/VCEEncC/x64/avutil-61.dll
+    SHA256: 3d9f8ba601c3107962a8263315b687988e3dbbdaebee47e281e37798f37d1cc1
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/avutil-61.dll
+  - Path: exe_files/VCEEncC/x64/libass-9.dll
+    SHA256: 19a4beaec188a6fac2ecab1a0af13769fe0bcb20839ea88f05d1974f6f83253d
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/libass-9.dll
+  - Path: exe_files/VCEEncC/x64/libplacebo-360.dll
+    SHA256: aa657c8cec73661c537a3c74dbc26bd70716c57527e5b9893f8fb99d988da066
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/libplacebo-360.dll
+  - Path: exe_files/VCEEncC/x64/libvmaf.dll
+    SHA256: 27ca618b339a51980cf1447461d5e78bff3c3ab1d97bba5b36035a7f71c26c7a
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/libvmaf.dll
+  - Path: exe_files/VCEEncC/x64/nnedi3_weights.bin
+    SHA256: 27f382430435bb7613deb1c52f3c79c300c9869812cfe29079432a9c82251d42
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/nnedi3_weights.bin
+  - Path: exe_files/VCEEncC/x64/onnxruntime_providers_shared.dll
+    SHA256: 3b27e1417d12b73a6a34d80414c083e359e092d2f0ce572d7e67be8cdbe9e825
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/onnxruntime_providers_shared.dll
+  - Path: exe_files/VCEEncC/x64/onnxruntime.dll
+    SHA256: f5131591edac6b0a8090d0e329040a49319d7a689cb5b465235fbf7030fa8027
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/onnxruntime.dll
+  - Path: exe_files/VCEEncC/x64/swresample-7.dll
+    SHA256: 7d22539c55ba6814fa2c8754fd18b3691a6abd8403cd22bb6b1bb14191c5411a
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/swresample-7.dll
+  - Path: exe_files/VCEEncC/x64/VCEEncC64.exe
+    SHA256: f2c8f753944e7448327b4264448c685ff89bb7cc1434c392791129977d539add
+    Install:
+      TargetPath: exe_files/VCEEncC/x64/VCEEncC64.exe
+      Method: Copy
+  - Path: exe_files/VCEEncC/x86/avcodec-63.dll
+    SHA256: 72c033fd7a01fe9f6477b63c3f1bdb550ed5448574c671ffb9d75637a148391a
+    Install:
+      TargetPath: exe_files/VCEEncC/x86/avcodec-63.dll
+  - Path: exe_files/VCEEncC/x86/avdevice-63.dll
+    SHA256: ea2fb24adf13ec55e6485312a2d02572bdd30045fa6cedd6e0bece0e5d3fa568
+    Install:
+      TargetPath: exe_files/VCEEncC/x86/avdevice-63.dll
+  - Path: exe_files/VCEEncC/x86/avfilter-12.dll
+    SHA256: b63ef5e58f728fd27284b2016a9be1a7c3138336dd88ffd2ec060c75e6397c86
+    Install:
+      TargetPath: exe_files/VCEEncC/x86/avfilter-12.dll
+  - Path: exe_files/VCEEncC/x86/avformat-63.dll
+    SHA256: 5ad289f799d2c55ee872fcc4136aef07c75a536c6bb3fce7f09d500479d7ac5d
+    Install:
+      TargetPath: exe_files/VCEEncC/x86/avformat-63.dll
+  - Path: exe_files/VCEEncC/x86/avutil-61.dll
+    SHA256: 9b9555b635ee8436b24972645c77030e5c984fe7c81f7a51884bbd790e387959
+    Install:
+      TargetPath: exe_files/VCEEncC/x86/avutil-61.dll
+  - Path: exe_files/VCEEncC/x86/libass-9.dll
+    SHA256: c942c001f8c062b0bb119d15bbacfe69269249a2364230162c93c31dbcaadcb0
+    Install:
+      TargetPath: exe_files/VCEEncC/x86/libass-9.dll
+  - Path: exe_files/VCEEncC/x86/libplacebo-360.dll
+    SHA256: c690854e6e4ac8ad585b36f70e2c6750528aabf1c9fa07d6f8aba9af686a37d3
+    Install:
+      TargetPath: exe_files/VCEEncC/x86/libplacebo-360.dll
+  - Path: exe_files/VCEEncC/x86/nnedi3_weights.bin
+    SHA256: 27f382430435bb7613deb1c52f3c79c300c9869812cfe29079432a9c82251d42
+    Install:
+      TargetPath: exe_files/VCEEncC/x86/nnedi3_weights.bin
+  - Path: exe_files/VCEEncC/x86/onnxruntime_providers_shared.dll
+    SHA256: 3b27e1417d12b73a6a34d80414c083e359e092d2f0ce572d7e67be8cdbe9e825
+    Install:
+      TargetPath: exe_files/VCEEncC/x86/onnxruntime_providers_shared.dll
+  - Path: exe_files/VCEEncC/x86/onnxruntime.dll
+    SHA256: f5131591edac6b0a8090d0e329040a49319d7a689cb5b465235fbf7030fa8027
+    Install:
+      TargetPath: exe_files/VCEEncC/x86/onnxruntime.dll
+  - Path: exe_files/VCEEncC/x86/swresample-7.dll
+    SHA256: 85922cf0b1fbb5c87994c69dde841130f4063c6ac38459f2651c0d72ef236dd8
+    Install:
+      TargetPath: exe_files/VCEEncC/x86/swresample-7.dll
+  - Path: exe_files/VCEEncC/x86/VCEEncC.exe
+    SHA256: 2c56d241b4ceb51a403985902fdf3fa23c21cc55aa4bd087e15c5afdba5c73c4
+    Install:
+      TargetPath: exe_files/VCEEncC/x86/VCEEncC.exe
+      Method: Copy
+  - Path: plugins/auo_setup.auf
+    SHA256: d9641b0e9476c8fbf7ded5e10b32c7509783eb0b8e5403ebc1365d7eb4af9dc8
+    Install:
+      TargetPath: plugins/auo_setup.auf
+  - Path: plugins/VCEEnc_uninstall.bat
+    SHA256: 0d5eb0dfd418797f9f704723b030ae5116bb690358daeaecece789b9b97836d8
+    Install:
+      TargetPath: plugins/VCEEnc_uninstall.bat
+  - Path: plugins/VCEEnc.auo
+    SHA256: 4338b39e485d88bcbf74d8c0b75b30efc1676b8ecd71bf7d6e14493528e53a1d
+    Install:
+      TargetPath: plugins/VCEEnc.auo
+  - Path: plugins/VCEEnc.en.ini
+    SHA256: e1d9e83ed599724ccfb59b81bb217b89345eac6202e4f62d87b072c3252a50ef
+    Install:
+      TargetPath: plugins/VCEEnc.en.ini
+      ConfFile: true
+  - Path: plugins/VCEEnc.ini
+    SHA256: 6c798c3afb4ed3a961ecaa633067d4d75368729773583d76753638d43ac9dc6b
+    Install:
+      TargetPath: plugins/VCEEnc.ini
+      ConfFile: true
+  - Path: plugins/VCEEnc.zh.ini
+    SHA256: f3d283bbc6c7efcb50c168b5d7f2324fea5cae540c4de278602795959c43ac62
+    Install:
+      TargetPath: plugins/VCEEnc.zh.ini
+      ConfFile: true
+  - Path: plugins/AV1/AV1 標準.stg
+    SHA256: c3f68d024ff4b4daced56b888dc9fcba4553adf2a5b7416f5137b69e6b0ababe
+    Install:
+      TargetPath: plugins/AV1/AV1 標準.stg
+      ConfFile: true
+  - Path: plugins/AV1/AV1 高画質.stg
+    SHA256: fade14c4308baaa9792576c96cee4eff4db1a4ff853620a2b920e59098700916
+    Install:
+      TargetPath: plugins/AV1/AV1 高画質.stg
+      ConfFile: true
+  - Path: plugins/H.264/H.264 標準.stg
+    SHA256: 2f1294a1969fae3af9e23c8878641ca399ef6999faf26054a67fc3036c1e5629
+    Install:
+      TargetPath: plugins/H.264/H.264 標準.stg
+      ConfFile: true
+  - Path: plugins/H.264/H.264 高画質.stg
+    SHA256: 3a47c07f4e82f8ce9b236ee3b0f6e292b9fba62037b79c0e0e3905e4f807d103
+    Install:
+      TargetPath: plugins/H.264/H.264 高画質.stg
+      ConfFile: true
+  - Path: plugins/HEVC/HEVC 標準.stg
+    SHA256: 025ca12c6ef50a4a8f022dbdde39c58b7d853cd0f1771d2973cc9721e23f584a
+    Install:
+      TargetPath: plugins/HEVC/HEVC 標準.stg
+      ConfFile: true
+  - Path: plugins/HEVC/HEVC 高画質.stg
+    SHA256: fc74c91553fc6c85ae04976f038a4b15d4b2e1eb3fbd2a3f6b0cf12ef6a011ad
+    Install:
+      TargetPath: plugins/HEVC/HEVC 高画質.stg
+      ConfFile: true
+Plugins:
+- Name: VCEEnc
+  Information: VCEEnc 9.19
+  Type: Output
+  InstallPath: plugins/VCEEnc.auo
+ManifestVersion: 0.3.0
