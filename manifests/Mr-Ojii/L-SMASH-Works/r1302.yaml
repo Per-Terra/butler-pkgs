@@ -4,7 +4,7 @@
 Identifier: L-SMASH-Works
 DisplayName: L-SMASH Works
 Version: r1302
-ReleaseDate: 2026-12-30
+ReleaseDate: 2026-12-31
 Section: Plugin/Input
 Architecture: x64
 InstalledSize: 167039340
@@ -14,8 +14,8 @@ Description: AviUtl用入力プラグインその他
 Website:
 - https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds
 Files:
-- SourceUrl: https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/download/build-20261230-041929/L-SMASH-Works_r1302_Mr-Ojii_vimeo.zip
-  SHA256: 977c25e65287f2310809a0e6448ca349d1380310dcb99292500d67f0f2f4bba0
+- SourceUrl: https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/download/build-20261231-043028/L-SMASH-Works_r1302_Mr-Ojii_vimeo.zip
+  SHA256: e0d6d893fb81697cfb39a953fe2c7bf1a33d0091717b44edbbca9dc29838569d
   Files:
   - Path: About-this-build.txt
     SHA256: 1e76012f7795f9891f296c68129b92303ea2b98cfe10e6a7ec81941532739e5e
@@ -24,33 +24,33 @@ Files:
   - Path: AviSynth/README
     SHA256: 8cf106368fe7413c3b94bde0f9d1cd0e6f10f7ab39c0f6108bce9a80758fbc99
   - Path: AviSynth/x64/LSMASHSource.dll
-    SHA256: 216038474539dfb2b5610e43f562509fab22ea81c9b825849ae444c543e0695a
+    SHA256: 156b22c7f1e40207fbd812a74a2189c46782704651a262fec2c092377521aa7e
     Install:
       TargetPath: plugins/LSMASHSource.dll
   - Path: AviSynth/x86/LSMASHSource.dll
-    SHA256: c31236b5241cddec2e362ee2a71df9dc6861ecb6444fd10f472c1d937b950cc9
+    SHA256: 6056f49ca2d1b49397d57290427354fbe973e45818ffda41db85795414a0b55f
     Install:
       TargetPath: plugins/LSMASHSource.dll
   - Path: AviUtl/LICENSE
     SHA256: 9bd10603f8c16cb6de76a12c801b8617401d9d58ca764c5fc3231241f487d99a
   - Path: AviUtl/lwcolor.auc
-    SHA256: eb8f7ad017d5cbaeb69c97e6732a5c5e4d41b11bbcf37670826fcb0ed699dbee
+    SHA256: 79457da94a7014828e90816a7749d690adaa1d20e19b11285174142d04c4d75e
     Install:
       TargetPath: plugins/lwcolor.auc
   - Path: AviUtl/lwdumper.auf
-    SHA256: bccf34a1b3682a57d36733bb52e840c8cba669516b3d1668aaab1e7d6a9d7e40
+    SHA256: fb6f7e597bdeca51141d0a82368b7eca69498b84bede065380e648721e5d6ac2
     Install:
       TargetPath: plugins/lwdumper.auf
   - Path: AviUtl/lwinput.aui
-    SHA256: da3ee1f9d19cc6567029b134254b293b23d9e62fb65c49eb6e281eee7b633b83
+    SHA256: 25c9a35d83ac9501ccc5c1f9b549237584b34b6c974ce771db0c742e8349be41
     Install:
       TargetPath: plugins/lwinput.aui
   - Path: AviUtl/lwinput64.aui
-    SHA256: e46b1a0c96f2eb5cff1c2d9f8c66fac9219affd1f44acecd6709c2b725f2a222
+    SHA256: 4e7186159831c66c8ab45c7f1fdf7b91a6f182a29b441543916d7df28f754882
     Install:
       TargetPath: plugins/lwinput64.aui
   - Path: AviUtl/lwmuxer.auf
-    SHA256: 81fab77a31cbf566a3d7194e1dce43e37e8837124f667e8dab3455c690614d6a
+    SHA256: 32474ce539de4a4cd2331f9896d7a9a2a7241a90be88149415d118179b42ab8a
     Install:
       TargetPath: plugins/lwmuxer.auf
   - Path: AviUtl/README
@@ -60,7 +60,7 @@ Files:
   - Path: AviUtl2/LICENSE
     SHA256: 5b5c726137e9430fe36586c5c4ff2acdc6334fc1c95a530cd97806710b7a82a5
   - Path: AviUtl2/lwinput.aui2
-    SHA256: 708b4ef173fd2c0934824d5e7f7a8fd9cc32b55794f20e9bf3d47d868ff875fe
+    SHA256: 053fb5d4d4182d8197c811bb6c5b0fffe075404220dc0d16f023c6e46643a50c
   - Path: AviUtl2/README
     SHA256: 0946f026c3ff7f059101007a74f4612fb30382486c9359536e87701aec2c9e3e
   - Path: AviUtl2/README.ja
@@ -90,11 +90,11 @@ Files:
   - Path: VapourSynth/README
     SHA256: 69a661522c051872890c487bd6bb778f258f3bfd0190f0e83aa6f7c0a047753f
   - Path: VapourSynth/x64/libvslsmashsource.dll
-    SHA256: 5ea6274a7cbb37021400e51d543adf8dcb4856506a581bf29fadf67e80aad54f
+    SHA256: b9c47c093b720dc1d10b9023f9d1046c6918ffafb304501afc94534cef972c9d
     Install:
       TargetPath: plugins/libvslsmashsource.dll
   - Path: VapourSynth/x86/libvslsmashsource.dll
-    SHA256: fd49434c6abab5ee91a71a4bad46dc6b0e11c1610161bee9d7301e84d129bba5
+    SHA256: 6ff9a7aba17216ac1148b005eda87d47172fa2acf4686ba9480322935b0a3ba9
     Install:
       TargetPath: plugins/libvslsmashsource.dll
 Plugins:
